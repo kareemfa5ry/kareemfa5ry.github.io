@@ -10,7 +10,7 @@
     "id": "revenue-manager-dates",
     "question": "When was Kareem Revenue Manager at Nesma Airlines?",
     "expect": "answer",
-    "must": ["2022", "2026"],
+    "must": ["2022", "2025"],
     "must_not": []
   },
   {
@@ -176,7 +176,7 @@
     "id": "chip-leadership",
     "question": "How has Kareem led or built teams and processes, what were the team sizes if known, and what changed under his leadership?",
     "expect": "answer",
-    "must": ["(one person to five|five)", "(four|route controllers)", "(Nesma|Nile Air)"],
+    "must": ["(one person to five|five)", "(six|route controllers)", "(Nesma|Nile Air)"],
     "must_not": [
       "(can only|only) discuss Kareem",
       "decline",

@@ -116,8 +116,8 @@ no-preference)` and `@supports (animation-timeline: view())`, keyframes from `op
 
 #### 1.2 `NN: Hero carries a chart of before and after results`
 
-- **Outcome**: on wide screens the hero's second column is a results card: annual revenue 1.6 to 5.0 USD M, seat
-  utilisation 71% to 81% (`src/content/experience/nesma-revenue-manager.md:9-17`), unmatched baggage records 66% to
+- **Outcome**: on wide screens the hero's second column is a results card: monthly revenue (Jan 2023 vs Jan 2024) 1.6 to 5.0 USD M, seat
+  utilisation (Jan 2023 vs Jan 2024) 71% to 81% (`src/content/experience/nesma-revenue-manager.md:9-17`), unmatched baggage records 66% to
   under 1% (`src/content/projects/operational-log-parser.md:18-23`). On narrow screens it sits under the buttons.
 - **Files**: `Hero.astro` (two-column grid from 60rem, a default `<slot />`); `index.astro` fills the slot with
   `<BeforeAfterChart>`; `src/components/charts/BeforeAfterChart.astro` gains a `title` prop (default "Results",
@@ -283,7 +283,7 @@ no-preference)` and `@supports (animation-timeline: view())`, keyframes from `op
 - **Content, all already stated in the files** (Kareem confirms the pick, content ask 2):
   - Nesma, Revenue Manager: team 1 to 5 (`nesma-revenue-manager.md:7`), USD 1.5M refund backlog cleared (`:21`),
     136-field transaction table (`:23`), average fare up 37% (`:29`).
-  - Nile Air: 4 route controllers and yield executives led (`nile-air-head-of-revenue.md:7`), 5 partner agreements
+  - Nile Air: 6 route controllers and yield executives led (`nile-air-head-of-revenue.md:7`), 5 partner agreements
     (3 interline, 2 codeshare, `:14`), 3-year outsourced audit (`:17`).
   - Nesma, consultant: 5-day, 15-hour AI course (`nesma-data-ai-consultant.md:11`).
   - Air Arabia: 3 airports of Umrah group bookings for a season (`air-arabia.md:10`), 3 weeks of manual servicing
