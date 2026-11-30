@@ -7,5 +7,6 @@ items:
   - Excel Data Model
   - star schema models with one-to-many relationships
   - Excel and VBA
+  - PowerPoint
   - automated daily reports
 ---

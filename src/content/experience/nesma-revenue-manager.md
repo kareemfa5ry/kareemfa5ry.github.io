@@ -3,19 +3,19 @@ title: "Revenue Manager"
 org: Nesma Airlines
 location: Cairo
 start: "2022-10"
-end: "2026-01"
+end: "2025-01"
 note: "Joined after new owners bought the airline, with reporting systems switched off. Built the revenue and data team from one person to five."
 order: 2
 results:
-  - label: Annual revenue
+  - label: "Monthly revenue, Jan 2023 vs Jan 2024"
     before: 1.6
     after: 5.0
     unit: USD M
-  - label: Seat utilisation
+  - label: "Seat utilisation, Jan 2023 vs Jan 2024"
     before: 71
     after: 81
     unit: "%"
-projects: [competitor-price-tracker, customer-route-analytics-power-bi]
+projects: [competitor-price-tracker, customer-route-analytics-power-bi, operational-log-parser]
 metrics:
   - value: "USD 1.5M"
     label: refund backlog cleared
@@ -28,6 +28,7 @@ bullets:
   - "Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window."
   - "Built a 136-field transaction table, one row per ticket action, combining four sales sources, with every money item kept in both original and reporting currency."
   - "Evaluated a commercial revenue management system (PROS), found it did not fit the Egyptian market, and built an in-house booking-curve forecast instead."
+  - "Wrote duties and KPIs for three departments: Revenue Management, Audit and Data Analysis."
   - text: "Priced against live competitor data from an automated tracker covering up to eight competing airlines per route (see Projects)."
     cv: [rpm]
   - text: "Owned weekly, seasonal and next-year flight schedules and aircraft utilisation reporting across owned and leased aircraft. Reviewed hosting and reservation system contracts with Hitit."
