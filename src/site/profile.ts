@@ -16,7 +16,7 @@ export const PROFILE_SUMMARY =
   "extra baggage and partners breaking contract rules, and I train commercial teams to use AI in their daily work.";
 
 export const STATS: readonly Stat[] = [
-  { value: "3×", label: "revenue growth in one year, USD 1.6M → 5.0M" },
+  { value: "3×", label: "January revenue, year on year, USD 1.6M → 5.0M" },
   { value: "USD 1.5M", label: "refund backlog cleared, ~60% without cash" },
   { value: "95%", label: "of audit breach cases accepted by Finance" },
   { value: "68M", label: "operational log records parsed and linked" },
