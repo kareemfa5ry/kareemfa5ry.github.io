@@ -33,5 +33,5 @@ bullets:
     cv: [rpm]
   - text: "Owned weekly, seasonal and next-year flight schedules and aircraft utilisation reporting across owned and leased aircraft. Reviewed hosting and reservation system contracts with Hitit."
     cv: [rpm]
-  - "January 2023 to January 2024: seats doubled while revenue tripled from USD 1.6 million to USD 5.0 million, with average fare up 37% and seat utilisation up from 71% to 81%."
+  - "Monthly figures, January 2023 vs January 2024: seats doubled while revenue tripled from USD 1.6 million to USD 5.0 million, with average fare up 37% and seat utilisation up from 71% to 81%."
 ---
