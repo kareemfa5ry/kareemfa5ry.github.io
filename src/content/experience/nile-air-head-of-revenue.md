@@ -18,6 +18,11 @@ bullets:
     cv: [rpm]
   - text: "Delivered interline agreements with flydubai, Pegasus and Hahn Air, and codeshare agreements with Air Cairo and EgyptAir, from contract to pricing setup and go-live."
     cv: [rpm]
+  - "Took Nile Air onto Amadeus Altéa Segment Revenue Management in three phases: shadow running, partial switch and full switch."
+  - "Set each route to run on autopilot or with manual review, with the RMS linked to Altéa Inventory and Altéa Group Manager."
+  - "Used its demand forecasts, with season settings and outlier cleaning, to set booking-class protections and overbooking levels."
+  - "Set business rules for price sensitivity and competition, and tracked missed revenue with Revenue Opportunity Monitoring."
+  - "Reported RASK, yield, load factor and point-of-sale trends, and used what-if simulations to advise the commercial team."
   - "Took the Amadeus revenue accounting system through go-live with Finance and the vendor, fixing live data errors until reported figures could be trusted."
   - "Wrote the audit rules and procedures for a three-year outsourced revenue audit (Sutherland) covering sales, reissues, refunds and agent booking behaviour."
   - text: "Built the network and revenue data warehouse in SQL and Excel, and the five-year business plan prepared for the planned stock market listing."

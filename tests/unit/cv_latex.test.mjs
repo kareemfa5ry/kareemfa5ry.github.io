@@ -14,10 +14,11 @@ test("every special character is escaped, once", () => {
 
 test("mapped Unicode becomes LaTeX", () => {
   assert.equal(escapeTex("2014–2016 — a · b × c"), "2014--2016 --- a \\textperiodcentered{} b \\texttimes{} c");
+  assert.equal(escapeTex("Altéa"), "Alt\\'ea");
 });
 
 test("an unmapped character stops the run and names its source", () => {
-  assert.throws(() => escapeTex("caf\u00e9", "air-arabia"), /air-arabia.*U\+e9/);
+  assert.throws(() => escapeTex("na\u00efve", "air-arabia"), /air-arabia.*U\+ef/);
 });
 
 test("two generations are byte-identical and complete", () => {

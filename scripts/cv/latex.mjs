@@ -4,13 +4,13 @@ const SPECIAL = {
   "~": "\\textasciitilde{}",
   "^": "\\textasciicircum{}",
 };
-const UNICODE = { "–": "--", "—": "---", "·": "\\textperiodcentered{}", "×": "\\texttimes{}" };
+const UNICODE = { "–": "--", "—": "---", "·": "\\textperiodcentered{}", "×": "\\texttimes{}", é: "\\'e" };
 
 // One regex pass over the special characters, so nothing is escaped twice; the Unicode map runs after it
 // (its output holds backslashes). Any other non-ASCII character stops the run, naming where it came from.
 export function escapeTex(text, where = "text") {
   const escaped = text.replace(/[\\&%$#_{}~^]/g, (c) => SPECIAL[c] ?? `\\${c}`);
-  const mapped = escaped.replace(/[–—·×]/g, (c) => UNICODE[c]);
+  const mapped = escaped.replace(/[–—·×é]/g, (c) => UNICODE[c]);
   const bad = mapped.match(/[^\t\n -~]/u);
   if (bad) {
     const code = bad[0].codePointAt(0).toString(16);
