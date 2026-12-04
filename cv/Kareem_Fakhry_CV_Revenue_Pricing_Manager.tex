@@ -11,13 +11,13 @@
 Revenue manager with 15 years in airline pricing, capacity, distribution and network planning, with the data skills to build the tools behind each decision. Restarted the commercial side of a grounded airline, cleared a USD 1.5 million refund backlog before sales reopened, and built the team, reports, forecasts and audits from nothing. Works closely with sales, finance, operations and technology partners.\par
 
 \section{Skills}
-\textbf{Revenue management:} Amadeus Alt\'ea Segment Revenue Management (Nile Air), Amadeus Alt\'ea Inventory (Nile Air), Amadeus Alt\'ea Group Manager (Nile Air), Amadeus Alt\'ea DCS (Nile Air), Pricing strategy, capacity and inventory control, overbooking, demand forecasting, group and contract pricing, competitor price tracking\par\vspace{1pt}
+\textbf{Revenue management:} Amadeus Alt\'ea Segment Revenue Management (Nile Air), Amadeus Alt\'ea Inventory (Nile Air), Amadeus Alt\'ea Revenue Accounting (Nile Air), Pricing strategy, capacity and inventory control, overbooking, demand forecasting, group and contract pricing, competitor price tracking\par\vspace{1pt}
 \textbf{Revenue assurance:} Partner audits, penalty and fee checks, refund control, settlement with partners, audit procedures\par\vspace{1pt}
 \textbf{Commercial:} Partner agreements (interline and codeshare), vendor negotiation, schedule planning, budgets and forecasts\par\vspace{1pt}
 \textbf{SQL and databases:} PostgreSQL, MySQL, DBeaver, joins and window functions, materialized views, indexing and query tuning, triggers\par\vspace{1pt}
 \textbf{BI and reporting:} Power BI, Power Query, Excel Data Model, star schema models with one-to-many relationships, Excel and VBA, PowerPoint, automated daily reports\par\vspace{1pt}
 \textbf{Statistics and analysis:} Descriptive statistics (mean, median, spread), box plots and outlier checks, significance tests on samples, demand forecasting, customer segmentation (classification), churn analysis\par\vspace{1pt}
-\textbf{Source systems:} Amadeus (inventory, revenue accounting, billing files), Hitit, Amadeus Alt\'ea Segment Revenue Management (Nile Air), Amadeus Alt\'ea Inventory (Nile Air), Amadeus Alt\'ea Group Manager (Nile Air), Amadeus Alt\'ea DCS (Nile Air), Hitit (schedule planning, Nile Air), ATPCO, Accelya, SAP, Oracle\par\vspace{1pt}
+\textbf{Source systems:} Amadeus (inventory, revenue accounting, billing files), Hitit, Amadeus Alt\'ea Segment Revenue Management (Nile Air), Amadeus Alt\'ea Inventory (Nile Air), Amadeus Alt\'ea Revenue Accounting (Nile Air), Hitit (schedule planning, Nile Air), ATPCO, Accelya, SAP, Oracle\par\vspace{1pt}
 \textbf{Leadership:} Built and led teams of five to six, trained a commercial department in AI\par\vspace{1pt}
 
 \section{Experience}
@@ -33,8 +33,6 @@ Revenue manager with 15 years in airline pricing, capacity, distribution and net
   \item Restarted commercial operations in two to three months, from first assessment to the first branded departure. Rebuilt reporting by hand with six sales agents and corrected all fares before sales reopened.
   \item While systems were offline, confirmed bookings and prices by phone with the six sales agents until systems returned three months later.
   \item Cleared a USD 1.5 million customer refund backlog before sales reopened. Settled about 60\% without cash, through future incentives and discounted peak-season seat blocks given to selected top agents, who also helped rebuild market trust. Resolved most of the rest by checking each claim against passengers already moved to other airlines and flights later operated.
-  \item Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window.
-  \item Built a 136-field transaction table, one row per ticket action, combining four sales sources, with every money item kept in both original and reporting currency.
   \item Evaluated a commercial revenue management system (PROS), found it did not fit the Egyptian market, and built an in-house booking-curve forecast instead.
   \item Wrote duties and KPIs for three departments: Revenue Management, Audit and Data Analysis.
   \item Priced against live competitor data from an automated tracker covering up to eight competing airlines per route (see Projects).
@@ -49,12 +47,13 @@ Revenue manager with 15 years in airline pricing, capacity, distribution and net
   \item Brought fare filing in-house by securing a two-week ATPCO training programme, removing a paid outside dependency. ATPCO is the industry database where airlines file their fares.
   \item Monitored route performance against targets and recommended extra flights, tactical cancellations and aircraft swaps based on demand and operating cost.
   \item Delivered interline agreements with flydubai, Pegasus and Hahn Air, and codeshare agreements with Air Cairo and EgyptAir, from contract to pricing setup and go-live.
-  \item Took Nile Air onto Amadeus Alt\'ea Segment Revenue Management in three phases: shadow running, partial switch and full switch.
-  \item Set each route to run on autopilot or with manual review, with the RMS linked to Alt\'ea Inventory and Alt\'ea Group Manager.
-  \item Used its demand forecasts, with season settings and outlier cleaning, to set booking-class protections and overbooking levels.
-  \item Set business rules for price sensitivity and competition, and tracked missed revenue with Revenue Opportunity Monitoring.
-  \item Reported RASK, yield, load factor and point-of-sale trends, and used what-if simulations to advise the commercial team.
-  \item Took the Amadeus revenue accounting system through go-live with Finance and the vendor, fixing live data errors until reported figures could be trusted.
+  \item Core member of the revenue team on Nile Air's Amadeus Alt\'ea implementation, covering Segment Revenue Management, Inventory, DCS and Revenue Accounting. Tested and validated the RMS through a three-phase cutover: shadow mode, gradual cutover, full cutover.
+  \item Configured RMS control rules (autopilot or manual) and business rules for aggregation, price sensitivity, competition and Revenue Opportunity Monitoring, with guidance from Amadeus.
+  \item Worked with ground operations on the Alt\'ea DCS rollout so that no-show, go-show and boarded counts fed the demand forecasts correctly.
+  \item Refined time-series, unconstrained-demand and hybrid (Q) forecasts with seasons, special events, outlier removal and manual corrections. Set booking-class protections, authorisation levels and overbooking limits from show-rate and denied-boarding targets, cutting seat spoilage while keeping denied boardings under control.
+  \item Adjusted leg-cabin bid-price vectors, used Displacement-Adjusted Virtual Nesting (DAVN) to value connecting segments by their displacement cost, and managed cross-cabin sharing and saleable aircraft configurations.
+  \item Tracked RASK, yield, load factor and point-of-sale trends on Segment RM dashboards for daily decisions, tested rule changes in simulation before applying them, and measured their revenue impact with Revenue Opportunity Monitoring.
+  \item Took the Amadeus revenue accounting system through go-live with Finance and the vendor, and helped fix its data-quality problems after the EGP devaluation distorted historical ROE-based yields and reduced forecast accuracy.
   \item Wrote the audit rules and procedures for a three-year outsourced revenue audit (Sutherland) covering sales, reissues, refunds and agent booking behaviour.
   \item Decided with Planning which flights to cancel and which to operate through the COVID-19 closures and reopening.
 \end{itemize}
@@ -75,17 +74,11 @@ Revenue manager with 15 years in airline pricing, capacity, distribution and net
 \end{itemize}
 \stack{Python, Web scraping, Scheduled tasks, Power Query}
 
-\project{Daily revenue data pipeline and forecasting dashboard}{Nesma Airlines, 2026}
-\begin{itemize}
-  \item Loads daily ticket and flight exports into PostgreSQL and applies only the rows that changed, found by comparing checksums. Runs in 17 stages that restart from the point of failure. A normal daily run takes about 9 minutes.
-  \item Forecasts every flight departing in the next 14 days by comparing its bookings so far with similar past flights, then scores each flight and flags the ones that need a pricing or inventory action.
-\end{itemize}
-\stack{PostgreSQL, Materialized views, Python, React, GraphQL, Redis}
-
 \project{Revenue audit engine}{Nesma Airlines}
 \begin{itemize}
   \item Checked every ticket against filed fare rules and contracted fees. Flagged refunds without the required penalty, refunds on non-refundable fares, late cancellations of issued tickets, and churning (an agent booking and cancelling the same seats again and again).
   \item Defined 38 standard breach categories and ran a manual check in parallel before relying on the automation.
+  \item One quarter: 1,305 breaches across 170 sales partners, worth about USD 106,000, audited in weekly periods. About 957 were refunds, 171 voids and 100 commission cases. Finance accepted about 95\% of the cases submitted.
 \end{itemize}
 \stack{Excel \& VBA, Power Query, pandas, Amadeus billing files}
 
