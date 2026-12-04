@@ -41,7 +41,7 @@ export const CV_FILES: readonly CvFile[] = [
     headline: "Revenue and Pricing Manager | Pricing · Capacity · Demand Forecasting · Revenue Assurance",
     summary:
       "Revenue manager with 15 years in airline pricing, capacity, distribution and network planning, with the data skills to build the tools behind each decision. Restarted the commercial side of a grounded airline, cleared a USD 1.5 million refund backlog before sales reopened, and built the team, reports, forecasts and audits from nothing. Works closely with sales, finance, operations and technology partners.",
-    projects: ["competitor-price-tracker", "daily-revenue-pipeline", "revenue-audit-engine", "operational-log-parser"],
+    projects: ["competitor-price-tracker", "revenue-audit-engine", "operational-log-parser"],
     skills: [
       "revenue-management",
       "revenue-assurance",

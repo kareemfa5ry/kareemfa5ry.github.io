@@ -17,8 +17,7 @@ screenshots: []
 bullets:
   - "Checked every ticket against filed fare rules and contracted fees. Flagged refunds without the required penalty, refunds on non-refundable fares, late cancellations of issued tickets, and churning (an agent booking and cancelling the same seats again and again)."
   - "Defined 38 standard breach categories and ran a manual check in parallel before relying on the automation."
-  - text: "One quarter: 1,305 breaches across 170 sales partners, worth about USD 106,000, audited in weekly periods. About 957 were refunds, 171 voids and 100 commission cases. Finance accepted about 95% of the cases submitted."
-    cv: [sda]
+  - "One quarter: 1,305 breaches across 170 sales partners, worth about USD 106,000, audited in weekly periods. About 957 were refunds, 171 voids and 100 commission cases. Finance accepted about 95% of the cases submitted."
   - text: "The problem was finding agent rule breaches and raising debit memos at the airline's scale without an outside audit company."
     cv: []
   - text: "Two audit streams ran. The fare audit stored newly created fare bases and values in a table, then used rule logic and a lookup to flag differences between coded and used values."
