@@ -11,7 +11,7 @@ metrics:
   - value: "90 days"
     label: of future fares collected
   - value: "8"
-    label: competing airlines per route, at most
+    label: competing airlines per route at most, 9 on Cairo–Jeddah
 screenshots:
   - src: ../../assets/projects/competitor-price-tracker/01-fare-matrix-by-airline.png
     alt: "Version 2 fare matrix in Excel for the JED/CAI sector: one row per departure date from 12/06/2024 to 11/07/2024 and one column per airline (Air Arabia Egypt, Air Cairo, Egyptair, Flyadeal, Flyegypt, flynas, Nesma Airlines, Nile Air and Saudia), with the lowest fare of each date in green and the highest in red, next to a slicer of 20 sectors."
@@ -32,7 +32,7 @@ screenshots:
     alt: "The completion email 'Data Scraping and Cleaning Completed', saying the script finished and the cleaned files (MYSec and OAL) were created on 2024-08-06."
     caption: "Version 2: the notice sent after each daily run"
 bullets:
-  - "Started as a script that captured fare calendar screenshots for the daily report. Grew into a scheduled scraper on company servers collecting one-way and 14-day return prices 90 days ahead for up to eight competing airlines per route."
+  - "Started as a script that captured fare calendar screenshots for the daily report. Grew into a scheduled scraper on company servers collecting one-way and 14-day return prices 90 days ahead for up to eight competing airlines per route, and nine on Cairo–Jeddah."
   - text: "Cleaned data was emailed automatically every day to the commercial team, the revenue team and the chairman, and fed the pricing dashboards."
     cv: [sda]
   - text: "The goal was daily market prices for every route, to support pricing decisions, inspired by earlier use of a paid fare-tracking service."

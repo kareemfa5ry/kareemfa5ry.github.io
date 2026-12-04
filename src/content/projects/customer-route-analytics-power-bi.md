@@ -1,6 +1,7 @@
 ---
 title: "Customer and route analytics in Power BI"
 org: Nesma Airlines
+period: "2022–2025"
 order: 1
 summary: >-
   Power BI dashboards for demand forecasting, customer segmentation, personalised offers and churn, backed by significance tests on sampled routes.
@@ -24,6 +25,8 @@ screenshots:
     alt: "Power BI data model with one sales fact table, SALES_NE_YTD, linked one-to-many to lookup tables for fare basis, booking class, sale, action and departure dates, country, travel agent, service type, advance payment, currency and sector routes."
     caption: "Data model: one sales fact table with its linked lookup tables"
 bullets:
+  - text: "Role: Revenue Manager, Nesma Airlines."
+    cv: []
   - "Built dashboards for demand forecasting, customer segmentation by classification, personalised offers and customer churn."
   - "Used averages, medians and spread measures, box plots to find outliers, and significance tests on sampled routes to check whether differences between routes were real before acting on them."
   - text: "The dashboards covered forecasting, customer segmentation, personalised offers and churn."
