@@ -22,10 +22,13 @@ results:
     unit: "%"
     note: cut from 66% to under 1%
 bullets:
+  - text: "Role: Revenue Manager, Nesma Airlines."
+    cv: []
   - text: "Parsed 68 million raw airline operational log records covering 17 months, and linked 11 million ticket events across separate systems."
     cv: [sda]
   - "Matched 99% of 939,000 checked bags to the ticket that owned them, cutting unmatched records from 66% to under 1%. Found 40,981 paid extra-baggage records with no matching ticket, for revenue recovery."
-  - "Confirmed 2,708 no-shows out of 3,779 cases checked, and set aside cases with conflicting boarding evidence so no passenger was wrongly charged."
+  - text: "Confirmed 2,708 no-shows out of 3,779 cases checked, and set aside cases with conflicting boarding evidence so no passenger was wrongly charged."
+    cv: [sda]
   - text: "Made a key query about 660 times faster by adding a missing index. Protected results with locked tables, row fingerprints (SHA-256 hashing) and 193 automated tests."
     cv: [sda]
   - text: "The problem was raw airline operational logs that no one could trust. The aim was linked, trusted records, then lost revenue and wrong no-show charges found from them."
