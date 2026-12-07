@@ -22,9 +22,7 @@ metrics:
   - value: "+37%"
     label: average fare in one year
 bullets:
-  - "Restarted the revenue department in two to three months, from first assessment to the first branded departure, for an airline relaunching from near-shutdown: rebuilt reporting by hand, confirmed bookings and prices by phone with six agents, and checked every fare before sales reopened."
-  - text: "While systems were offline, confirmed bookings and prices by phone with the six sales agents until systems returned three months later."
-    cv: [sda]
+  - "Restarted the revenue department in two to three months, from first assessment to the first branded departure, for an airline relaunching from near-shutdown: rebuilt reporting by hand, confirmed bookings and prices by phone with six agents until systems returned three months later, and checked every fare before sales reopened."
   - text: "Cleared a USD 1.5 million customer refund backlog before sales reopened. Settled about 60% without cash, through future incentives and discounted peak-season seat blocks given to selected top agents, who also helped rebuild market trust. Resolved most of the rest by checking each claim against passengers already moved to other airlines and flights later operated."
     cv: [rpm]
   - text: "Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window. It uses Power Query, a Power Pivot data model, up to 22 pivot tables and a route profitability matrix, and went through 29 versions over two years."
