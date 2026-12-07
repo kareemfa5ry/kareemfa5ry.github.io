@@ -24,5 +24,5 @@ export const DOMAIN: readonly string[] = [
   "Disruption brings cancellations, rebookings and refunds, and each case must be separated into what is really owed and what only looks owed.",
   "A no-show is a passenger who neither travelled nor cancelled; charging one correctly needs boarding evidence, and cases with conflicting evidence should be set aside.",
   "An online travel agency sells tickets and must also service them, and each servicing case can cost money and create debit memos from airlines.",
-  "At Nesma, a commercial revenue management system (PROS) was evaluated and not licensed because its modules did not fit the Egyptian market; an in-house forecast was built instead. At Nile Air, Kareem ran Amadeus Altéa Segment Revenue Management in live use.",
+  "At Nesma, commercial revenue management systems were evaluated against the market's needs and not licensed because their modules did not fit the Egyptian market; an in-house forecast was built instead. At Nile Air, Kareem ran Amadeus Altéa Segment Revenue Management in live use.",
 ];

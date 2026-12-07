@@ -9,4 +9,6 @@ items:
   - Excel and VBA
   - PowerPoint
   - automated daily reports
+  - building dashboards for stakeholders (Excel)
+  - end-to-end report automation (scheduled tasks, refresh, saved copies, error emails)
 ---

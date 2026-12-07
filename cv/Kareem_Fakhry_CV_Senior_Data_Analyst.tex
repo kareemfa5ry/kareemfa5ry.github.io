@@ -12,11 +12,11 @@ Data analyst in the travel industry, with 15 years in airlines, almost 9 of them
 
 \section{Skills}
 \textbf{SQL and databases:} PostgreSQL, MySQL, DBeaver, joins and window functions, materialized views, indexing and query tuning, triggers\par\vspace{1pt}
-\textbf{BI and reporting:} Power BI, Power Query, Excel Data Model, star schema models with one-to-many relationships, Excel and VBA, PowerPoint, automated daily reports\par\vspace{1pt}
-\textbf{Statistics and analysis:} Descriptive statistics (mean, median, spread), box plots and outlier checks, significance tests on samples, demand forecasting, customer segmentation (classification), churn analysis\par\vspace{1pt}
-\textbf{Programming:} Python (pandas, psycopg), web scraping, scheduled jobs, web dashboards (React, GraphQL, Redis)\par\vspace{1pt}
+\textbf{BI and reporting:} Power BI, Power Query, Excel Data Model, star schema models with one-to-many relationships, Excel and VBA, PowerPoint, automated daily reports, building dashboards for stakeholders (Excel), end-to-end report automation (scheduled tasks, refresh, saved copies, error emails)\par\vspace{1pt}
+\textbf{Statistics and analysis:} Descriptive statistics (mean, median, spread), box plots and outlier checks, significance tests on samples, demand forecasting, customer segmentation (classification), churn analysis, aggregation modes, multiplicative seasonal decomposition, linear regression, Q forecasting\par\vspace{1pt}
+\textbf{Programming:} Python (pandas, psycopg), web scraping, scheduled jobs, web dashboards (React, GraphQL, Redis), Python browser automation for reservation system reports, KNIME audit workflows, Windows Task Scheduler\par\vspace{1pt}
 \textbf{AI:} AI-assisted development (Cursor, VS Code, Windsurf), AI agents and automated workflows, AI training for business teams\par\vspace{1pt}
-\textbf{Source systems:} Amadeus (inventory, revenue accounting, billing files), Hitit, Amadeus Alt\'ea Segment Revenue Management (Nile Air), Amadeus Alt\'ea Inventory (Nile Air), Amadeus Alt\'ea Revenue Accounting (Nile Air), Hitit (schedule planning, Nile Air), ATPCO, Accelya, SAP, Oracle\par\vspace{1pt}
+\textbf{Source systems:} Amadeus (inventory, revenue accounting, billing files), Hitit, Amadeus Alt\'ea Segment Revenue Management (Nile Air), Amadeus Alt\'ea Inventory (Nile Air), Amadeus Alt\'ea Revenue Accounting (Nile Air), Hitit (schedule planning, Nile Air), ATPCO, Infare, RateGain, SAP, Oracle\par\vspace{1pt}
 
 \section{Experience}
 \role{Data and AI Consultant (freelance)}{Freelance}{Cairo \textperiodcentered{} Feb 2025 -- Present}
@@ -28,12 +28,10 @@ Data analyst in the travel industry, with 15 years in airlines, almost 9 of them
 \role{Revenue Manager}{Nesma Airlines}{Cairo \textperiodcentered{} Oct 2022 -- Jan 2025}
 \rolenote{Joined after new owners bought the airline, with reporting systems switched off. Built the revenue and data team from one person to five.}
 \begin{itemize}
-  \item Restarted commercial operations in two to three months, from first assessment to the first branded departure. Rebuilt reporting by hand with six sales agents and corrected all fares before sales reopened.
-  \item While systems were offline, confirmed bookings and prices by phone with the six sales agents until systems returned three months later.
-  \item Cleared a USD 1.5 million customer refund backlog before sales reopened. Settled about 60\% without cash, through future incentives and discounted peak-season seat blocks given to selected top agents, who also helped rebuild market trust. Resolved most of the rest by checking each claim against passengers already moved to other airlines and flights later operated.
-  \item Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window.
+  \item Restarted the revenue department in two to three months, from first assessment to the first branded departure, for an airline relaunching from near-shutdown: rebuilt reporting by hand, confirmed bookings and prices by phone with six agents until systems returned three months later, and checked every fare before sales reopened.
+  \item Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window. It uses Power Query, a Power Pivot data model, up to 22 pivot tables and a route profitability matrix, and went through 29 versions over two years.
   \item Built a 136-field transaction table, one row per ticket action, combining four sales sources, with every money item kept in both original and reporting currency.
-  \item Evaluated a commercial revenue management system (PROS), found it did not fit the Egyptian market, and built an in-house booking-curve forecast instead. It came within 1.8\% of actual monthly revenue (June 2024).
+  \item Evaluated commercial revenue management systems against the market's needs and built an in-house booking-curve forecast instead, which came within 1.8\% of actual monthly revenue (June 2024).
   \item Wrote duties and KPIs for three departments: Revenue Management, Audit and Data Analysis.
   \item Monthly figures, January 2023 vs January 2024: seats doubled while revenue tripled from USD 1.6 million to USD 5.0 million, with average fare up 37\% and seat utilisation up from 71\% to 81\%.
 \end{itemize}
@@ -50,7 +48,6 @@ Data analyst in the travel industry, with 15 years in airlines, almost 9 of them
   \item Took the Amadeus revenue accounting system through go-live with Finance and the vendor, and helped fix its data-quality problems after the EGP devaluation distorted historical ROE-based yields and reduced forecast accuracy.
   \item Wrote the audit rules and procedures for a three-year outsourced revenue audit (Sutherland) covering sales, reissues, refunds and agent booking behaviour.
   \item Built the network and revenue data warehouse in SQL and Excel, and the five-year business plan prepared for the planned stock market listing.
-  \item Decided with Planning which flights to cancel and which to operate through the COVID-19 closures and reopening.
 \end{itemize}
 
 \role{Air Arabia}{Egypt and UAE}{Dec 2010 -- Jan 2016}
@@ -58,7 +55,6 @@ Data analyst in the travel industry, with 15 years in airlines, almost 9 of them
 \begin{itemize}
   \item Yield Management Executive: priced routes, controlled seat inventory and overbooking, analysed no-shows and group demand, and evaluated group requests. Handled the Egypt base across fares, sales, budget and promotions.
   \item Yield Management Executive: analysed 2014 ancillary revenue per passenger across 16 revenue streams, including seat selection, pre-booked and excess baggage, change and cancellation fees, inflight catering and duty free, and insurance and hotel commissions. Built the 2015 monthly ancillary budget per passenger for a budget forecast of 8.4 million passengers (+8\% on 2014).
-  \item Sales Support Executive: handled all contracted Umrah group bookings across three airports for a full season.
 \end{itemize}
 
 \section{Projects}
@@ -91,7 +87,7 @@ Data analyst in the travel industry, with 15 years in airlines, almost 9 of them
   \item Checked every ticket against filed fare rules and contracted fees. Flagged refunds without the required penalty, refunds on non-refundable fares, late cancellations of issued tickets, and churning (an agent booking and cancelling the same seats again and again).
   \item Defined 38 standard breach categories and ran a manual check in parallel before relying on the automation.
   \item One quarter: 1,305 breaches across 170 sales partners, worth about USD 106,000, audited in weekly periods. About 957 were refunds, 171 voids and 100 commission cases. Finance accepted about 95\% of the cases submitted.
-  \item Found about 24,000 churned bookings with an estimated USD 108,000 in avoidable GDS fees.
+  \item Found about 24,000 churned bookings with an estimated USD 108,000 in avoidable GDS fees. A monthly GDS churning violations report by agent backed the new churning limits in the ADM rules.
 \end{itemize}
 \stack{Excel \& VBA, Power Query, pandas, Amadeus billing files}
 

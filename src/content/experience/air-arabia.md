@@ -16,7 +16,8 @@ bullets:
     cv: [sda]
   - text: "Revenue Management Support Executive: supported the market study for the Jordan base launch."
     cv: [rpm]
-  - "Sales Support Executive: handled all contracted Umrah group bookings across three airports for a full season."
+  - text: "Sales Support Executive: handled all contracted Umrah group bookings across three airports for a full season."
+    cv: [rpm]
   - text: "Call Centre Representative: during the 2011 nationwide internet shutdown, kept passenger servicing running by hand for three weeks, calculating change and refund amounts manually."
     cv: []
 ---

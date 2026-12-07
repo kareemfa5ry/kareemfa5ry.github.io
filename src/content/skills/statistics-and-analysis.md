@@ -8,4 +8,8 @@ items:
   - demand forecasting
   - customer segmentation (classification)
   - churn analysis
+  - aggregation modes
+  - multiplicative seasonal decomposition
+  - linear regression
+  - Q forecasting
 ---

@@ -9,7 +9,8 @@ items:
   - Amadeus Altéa Revenue Accounting (Nile Air)
   - Hitit (schedule planning, Nile Air)
   - ATPCO
-  - Accelya
+  - Infare
+  - RateGain
   - SAP
   - Oracle
 ---

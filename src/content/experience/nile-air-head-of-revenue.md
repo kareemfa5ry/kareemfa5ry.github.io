@@ -30,5 +30,6 @@ bullets:
   - "Wrote the audit rules and procedures for a three-year outsourced revenue audit (Sutherland) covering sales, reissues, refunds and agent booking behaviour."
   - text: "Built the network and revenue data warehouse in SQL and Excel, and the five-year business plan prepared for the planned stock market listing."
     cv: [sda]
-  - "Decided with Planning which flights to cancel and which to operate through the COVID-19 closures and reopening."
+  - text: "Decided with Planning which flights to cancel and which to operate through the COVID-19 closures and reopening."
+    cv: [rpm]
 ---
