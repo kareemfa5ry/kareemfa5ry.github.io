@@ -2,7 +2,7 @@
 title: "Revenue Manager"
 org: Nesma Airlines
 location: Cairo
-start: "2022-10"
+start: "2022-03"
 end: "2025-01"
 note: "Joined after new owners bought the airline, with reporting systems switched off. Built the revenue and data team from one person to five."
 order: 2
