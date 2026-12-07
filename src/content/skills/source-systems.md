@@ -10,6 +10,8 @@ items:
   - Hitit (schedule planning, Nile Air)
   - ATPCO
   - Accelya
+  - Infare
+  - RateGain
   - SAP
   - Oracle
 ---

@@ -9,6 +9,9 @@ items:
   - capacity and inventory control
   - overbooking
   - demand forecasting
-  - group and contract pricing
+  - group, charter and contract pricing
   - competitor price tracking
+  - fare structure design
+  - pricing optimization and booking-class diagnostics
+  - ancillary and penalty fee strategy
 ---
