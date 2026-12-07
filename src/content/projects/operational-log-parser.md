@@ -1,19 +1,19 @@
 ---
 title: "Operational log parser and revenue checks"
-org: Nesma Airlines
-period: "2022–2025"
+org: Data and AI Consultant
+period: "2025–2026"
 order: 5
 summary: >-
-  A PostgreSQL parser that turns 68 million raw operational log records into linked ticket events, used to find unmatched baggage revenue and confirm no-shows.
+  A PostgreSQL parser that normalizes 68.46 million unique raw operational log records across five airline domains into linked ticket events, used to attribute checked bags to tickets and confirm no-shows.
 stack: [PostgreSQL, Triggers, Python, SHA-256, Automated tests]
 skills: [sql-and-databases, programming, revenue-assurance]
 metrics:
-  - value: "68M"
-    label: raw operational log records parsed
-  - value: "99%"
-    label: of 939,000 checked bags matched to their ticket
-  - value: "~660×"
-    label: faster key query after adding an index
+  - value: "68.46M"
+    label: unique raw operational log records normalized
+  - value: "99.3%"
+    label: of 938,000 checked bags attributed to their ticket
+  - value: "662.6x"
+    label: faster Passenger Journey pipeline after PostgreSQL indexing
 screenshots: []
 results:
   - label: Unmatched baggage records
@@ -22,15 +22,19 @@ results:
     unit: "%"
     note: cut from 66% to under 1%
 bullets:
-  - text: "Role: Revenue Manager, Nesma Airlines."
+  - text: "Role: Data and AI Consultant (Independent)."
     cv: []
-  - text: "Parsed 68 million raw airline operational log records covering 17 months, and linked 11 million ticket events across separate systems."
+  - text: "Processed and normalized 68.46M unique, deduplicated raw operational log records across five airline domains, achieving 100% record-level coverage with zero row loss. The logs cover 17 months, and the parser linked 11 million ticket events across separate systems."
     cv: [sda]
-  - "Matched 99% of 939,000 checked bags to the ticket that owned them, cutting unmatched records from 66% to under 1%. Found 40,981 paid extra-baggage records with no matching ticket, for revenue recovery."
+  - "Attributed 99.3% of 938,000 checked bags to the ticket that owned them, cutting unmatched records from 66% to under 1%."
+  - text: "Extracted and structured 40,981 additional-baggage events from operational logs, establishing a structured event dataset while preserving the distinction between extracted events and verified ticket-level links."
+    cv: []
   - text: "Confirmed 2,708 no-shows out of 3,779 cases checked, and set aside cases with conflicting boarding evidence so no passenger was wrongly charged."
+    cv: []
+  - text: "Optimized the Passenger Journey assembly pipeline, reducing execution time from 63.18 seconds to 0.095 seconds — a 662.6x improvement — through targeted PostgreSQL indexing. Protected results with locked tables, row fingerprints (SHA-256 hashing) and 193 automated tests."
     cv: [sda]
-  - text: "Made a key query about 660 times faster by adding a missing index. Protected results with locked tables, row fingerprints (SHA-256 hashing) and 193 automated tests."
-    cv: [sda]
+  - text: "Prepared 4.27M commercial ticket records for flight-level Plan vs. Actual analysis."
+    cv: []
   - text: "The problem was raw airline operational logs that no one could trust. The aim was linked, trusted records, then lost revenue and wrong no-show charges found from them."
     cv: []
   - text: "The parser produced 11.17 million cross-system ticket links and 1.78 million coupon life-cycle timelines. All 51 of 51 reconciliation checks passed."

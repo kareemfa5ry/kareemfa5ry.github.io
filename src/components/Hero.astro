@@ -13,8 +13,8 @@ interface Props {
 
 const { tagline } = Astro.props;
 const entries = byOrder(await getCollection("experience"));
-// Freelance is not an employer, so the consultant role stays out of the Worked with line.
-const employers = [...new Set(entries.map((entry) => entry.data.org))].filter((org) => org !== "Freelance");
+// Independent consulting is not an employer, so the consultant role stays out of the Worked with line.
+const employers = [...new Set(entries.map((entry) => entry.data.org))].filter((org) => org !== "Independent");
 ---
 
 <header data-globe-stop="hero">

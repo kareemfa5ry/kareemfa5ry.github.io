@@ -16,24 +16,23 @@ Data analyst in the travel industry, with 15 years in airlines, almost 9 of them
 \textbf{Statistics and analysis:} Descriptive statistics (mean, median, spread), box plots and outlier checks, significance tests on samples, demand forecasting, customer segmentation (classification), churn analysis, aggregation modes, multiplicative seasonal decomposition, linear regression, Q forecasting\par\vspace{1pt}
 \textbf{Programming:} Python (pandas, psycopg), web scraping, scheduled jobs, web dashboards (React, GraphQL, Redis), Python browser automation for reservation system reports, KNIME audit workflows, Windows Task Scheduler\par\vspace{1pt}
 \textbf{AI:} AI-assisted development (Cursor, VS Code, Windsurf), AI agents and automated workflows, AI training for business teams\par\vspace{1pt}
-\textbf{Source systems:} Amadeus (inventory, revenue accounting, billing files), Hitit, Amadeus Alt\'ea Segment Revenue Management (Nile Air), Amadeus Alt\'ea Inventory (Nile Air), Amadeus Alt\'ea Revenue Accounting (Nile Air), Hitit (schedule planning, Nile Air), ATPCO, Infare, RateGain, SAP, Oracle\par\vspace{1pt}
+\textbf{Source systems:} Amadeus (inventory, revenue accounting, billing files), Hitit, Hitit (schedule planning, Nile Air), ATPCO, Infare, RateGain, SAP, Oracle\par\vspace{1pt}
 
 \section{Experience}
-\role{Data and AI Consultant (freelance)}{Freelance}{Cairo \textperiodcentered{} Feb 2025 -- Present}
+\role{Data and AI Consultant}{Independent}{Cairo \textperiodcentered{} Feb 2025 -- Present}
 \begin{itemize}
-  \item Kept on as a consultant after the employee role ended. Built a daily forecasting pipeline and an audit application (see Projects).
+  \item Continued as an independent consultant after the Nesma employment ended, with no formal retention arrangement. Built a daily forecasting pipeline and an operational log parser (see Projects).
   \item Since August 2026, running a paid AI programme for the commercial department: a 5-day, 15-hour bilingual Arabic and English foundation course, then advanced sessions on AI agents and automated workflows. Each participant builds and presents a working workflow from their own daily tasks.
 \end{itemize}
 
 \role{Revenue Manager}{Nesma Airlines}{Cairo \textperiodcentered{} Mar 2022 -- Jan 2025}
-\rolenote{Joined after new owners bought the airline, with reporting systems switched off. Built the revenue and data team from one person to five.}
+\rolenote{Joined after new owners bought the airline, with reporting systems switched off.}
 \begin{itemize}
-  \item Restarted the revenue department in two to three months, from first assessment to the first branded departure, for an airline relaunching from near-shutdown: rebuilt reporting by hand, confirmed bookings and prices by phone with six agents until systems returned three months later, and checked every fare before sales reopened.
+  \item Monthly figures, January 2023 vs January 2024: seats doubled while revenue tripled from USD 1.6 million to USD 5.0 million, with average fare up 37\% and seat utilisation up from 71\% to 81\%.
+  \item Restarted the revenue department in two to three months, from first assessment to the first branded departure, for an airline relaunching from near-shutdown: rebuilt reporting by hand, confirmed bookings and prices by phone with six agents until systems returned three months later, and checked every fare before sales reopened. Built the revenue and data team from one person to five.
+  \item Briefed the CEO and chairman daily on performance and recommendations. Evaluated commercial revenue management systems against the market's needs and built an in-house booking-curve forecast instead, which came within 1.8\% of actual monthly revenue (June 2024). Personally developed Power BI dashboards for demand forecasting, customer segmentation and churn analysis (see Projects).
   \item Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window. It uses Power Query, a Power Pivot data model, up to 22 pivot tables and a route profitability matrix, and went through 29 versions over two years.
   \item Built a 136-field transaction table, one row per ticket action, combining four sales sources, with every money item kept in both original and reporting currency.
-  \item Evaluated commercial revenue management systems against the market's needs and built an in-house booking-curve forecast instead, which came within 1.8\% of actual monthly revenue (June 2024).
-  \item Wrote duties and KPIs for three departments: Revenue Management, Audit and Data Analysis.
-  \item Monthly figures, January 2023 vs January 2024: seats doubled while revenue tripled from USD 1.6 million to USD 5.0 million, with average fare up 37\% and seat utilisation up from 71\% to 81\%.
 \end{itemize}
 
 \role{Head of Revenue and Network Planning}{Nile Air}{Cairo \textperiodcentered{} Jan 2017 -- Jun 2021}
@@ -66,12 +65,11 @@ Data analyst in the travel industry, with 15 years in airlines, almost 9 of them
 \end{itemize}
 \stack{PostgreSQL, Materialized views, Python, React, GraphQL, Redis}
 
-\project{Operational log parser and revenue checks}{Nesma Airlines, 2022--2025}
+\project{Operational log parser and revenue checks}{Data and AI Consultant, 2025--2026}
 \begin{itemize}
-  \item Parsed 68 million raw airline operational log records covering 17 months, and linked 11 million ticket events across separate systems.
-  \item Matched 99\% of 939,000 checked bags to the ticket that owned them, cutting unmatched records from 66\% to under 1\%. Found 40,981 paid extra-baggage records with no matching ticket, for revenue recovery.
-  \item Confirmed 2,708 no-shows out of 3,779 cases checked, and set aside cases with conflicting boarding evidence so no passenger was wrongly charged.
-  \item Made a key query about 660 times faster by adding a missing index. Protected results with locked tables, row fingerprints (SHA-256 hashing) and 193 automated tests.
+  \item Processed and normalized 68.46M unique, deduplicated raw operational log records across five airline domains, achieving 100\% record-level coverage with zero row loss. The logs cover 17 months, and the parser linked 11 million ticket events across separate systems.
+  \item Attributed 99.3\% of 938,000 checked bags to the ticket that owned them, cutting unmatched records from 66\% to under 1\%.
+  \item Optimized the Passenger Journey assembly pipeline, reducing execution time from 63.18 seconds to 0.095 seconds --- a 662.6x improvement --- through targeted PostgreSQL indexing. Protected results with locked tables, row fingerprints (SHA-256 hashing) and 193 automated tests.
 \end{itemize}
 \stack{PostgreSQL, Triggers, Python, SHA-256, Automated tests}
 
@@ -82,21 +80,14 @@ Data analyst in the travel industry, with 15 years in airlines, almost 9 of them
 \end{itemize}
 \stack{Power BI, Power Query, Star schema, SQL, Excel}
 
-\project{Revenue audit engine}{Nesma Airlines}
+\project{Revenue audit engine}{Nesma Airlines, 2022--2025}
 \begin{itemize}
-  \item Checked every ticket against filed fare rules and contracted fees. Flagged refunds without the required penalty, refunds on non-refundable fares, late cancellations of issued tickets, and churning (an agent booking and cancelling the same seats again and again).
-  \item Defined 38 standard breach categories and ran a manual check in parallel before relying on the automation.
-  \item One quarter: 1,305 breaches across 170 sales partners, worth about USD 106,000, audited in weekly periods. About 957 were refunds, 171 voids and 100 commission cases. Finance accepted about 95\% of the cases submitted.
-  \item Found about 24,000 churned bookings with an estimated USD 108,000 in avoidable GDS fees. A monthly GDS churning violations report by agent backed the new churning limits in the ADM rules.
+  \item Personally designed and developed the complete engine, automating 38 existing Finance and Revenue Management rule categories.
+  \item Ran a manual check in parallel before relying on the automation.
+  \item One quarter: 1,305 rule breaches across 170 sales partners, about USD 106K in potential revenue leakage identified, audited in weekly periods. About 957 were refunds, 171 voids and 100 commission cases. Finance manually reviewed all 1,305 flagged breaches and accepted about 95\%.
+  \item Found 24,201 repeated booking and cancellation loops (churning): about USD 108K in avoidable GDS fees supporting eligible agency ADMs (subject to approval and enforcement). A monthly GDS churning violations report by agent backed the new churning limits in the ADM rules.
 \end{itemize}
 \stack{Excel \& VBA, Power Query, pandas, Amadeus billing files}
-
-\project{Competitor price tracker}{Nesma Airlines, 2023--2024}
-\begin{itemize}
-  \item Started as a script that captured fare calendar screenshots for the daily report. Grew into a scheduled scraper on company servers collecting one-way and 14-day return prices 90 days ahead for up to eight competing airlines per route, and nine on Cairo--Jeddah.
-  \item Cleaned data was emailed automatically every day to the commercial team, the revenue team and the chairman, and fed the pricing dashboards.
-\end{itemize}
-\stack{Python, Web scraping, Scheduled tasks, Power Query}
 
 \section{Education and training}
 \begin{itemize}

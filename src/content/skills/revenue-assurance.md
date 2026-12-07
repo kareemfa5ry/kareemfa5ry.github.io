@@ -2,6 +2,7 @@
 label: Revenue assurance
 order: 4
 items:
+  - Amadeus Altéa Revenue Accounting (Nile Air)
   - Partner audits
   - penalty and fee checks
   - refund control

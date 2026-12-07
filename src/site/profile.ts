@@ -21,7 +21,7 @@ export const STATS: readonly Stat[] = [
   { value: "3×", label: "January revenue, year on year, USD 1.6M → 5.0M" },
   { value: "USD 1.5M", label: "refund backlog cleared, ~60% without cash" },
   { value: "95%", label: "of audit breach cases accepted by Finance" },
-  { value: "68M", label: "operational log records parsed and linked" },
+  { value: "68.46M", label: "unique raw operational log records normalized" },
 ];
 
 /** The first three STATS, the outcome numbers the hero shows. */

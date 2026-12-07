@@ -29,7 +29,6 @@ export const CV_FILES: readonly CvFile[] = [
       "operational-log-parser",
       "customer-route-analytics-power-bi",
       "revenue-audit-engine",
-      "competitor-price-tracker",
     ],
     skills: ["sql-and-databases", "bi-and-reporting", "statistics-and-analysis", "programming", "ai", "source-systems"],
   },
