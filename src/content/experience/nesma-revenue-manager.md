@@ -31,13 +31,13 @@ bullets:
     cv: []
   - text: "Redesigned fare structures from the ground up: 15 to 16 class nested fare ladders benchmarked against competitors, with fare, fuel surcharge, tax and yield set per class. Set seasonal inventory rules per booking class for low, shoulder, high, peak and super-peak periods, and built a flight optimization workbook that ranks 26,826 flight and price-level combinations, with booking-class diagnostics that flag each class as efficiently priced or underpriced."
     cv: []
-  - text: "Found Saudi-origin bookings issued in Egyptian pounds (EGP) instead of Saudi riyals (SAR): 36% in June 2023, peaking at about 60% before the fix. Designed and filed a point-of-sale fee that cut the wrong-currency share to 20%, measured on the same Saudi-origin sales."
+  - text: "Found foreign-currency sales leakage driven by parallel-market exchange-rate disparities, peaking at about 60% before the fee. Designed and filed an ATPCO point-of-sale surcharge that cut it to about 20%, measured on the same sales population and methodology."
     cv: [rpm]
   - text: "Cleared a USD 1.5 million customer refund backlog before sales reopened. Settled about 60% without cash, through future incentives and discounted peak-season seat blocks given to selected top agents, who also helped rebuild market trust. Resolved most of the rest by checking each claim against passengers already moved to other airlines and flights later operated."
     cv: [rpm]
   - text: "Personally designed and developed the complete Revenue Audit Engine, automating 38 existing Finance and Revenue Management rule categories. In one quarter it flagged 1,305 rule breaches across 170 sales partners, about USD 106K in potential revenue leakage, reported weekly and quarterly to management (see Projects)."
     cv: []
-  - "Briefed the CEO and chairman daily on performance and recommendations. Evaluated commercial revenue management systems against the market's needs and built an in-house booking-curve forecast instead, which came within 1.8% of actual monthly revenue (June 2024). Personally developed Power BI dashboards for demand forecasting, customer segmentation and churn analysis (see Projects)."
+  - "Briefed executive leadership daily on performance and recommendations. Evaluated commercial revenue management systems against the market's needs and built an in-house booking-curve forecast instead, which came within 1.8% of actual monthly revenue (June 2024). Personally developed Power BI dashboards for demand forecasting, customer segmentation and churn analysis (see Projects)."
   - text: "Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window. It uses Power Query, a Power Pivot data model, up to 22 pivot tables and a route profitability matrix, and went through 29 versions over two years."
     cv: [sda]
   - text: "Built a 136-field transaction table, one row per ticket action, combining four sales sources, with every money item kept in both original and reporting currency."
@@ -46,7 +46,7 @@ bullets:
     cv: []
   - text: "Owned pricing, seat inventory and load factor by route."
     cv: [rpm]
-  - text: "Priced against live competitor data from an automated tracker covering up to eight competing airlines per route, and nine on Cairo–Jeddah (see Projects)."
+  - text: "Priced against live competitor data from an automated tracker covering up to 8–9 competing airlines per route (see Projects)."
     cv: [rpm]
   - text: "Owned weekly, seasonal and next-year flight schedules and aircraft utilisation reporting across owned and leased aircraft. Reviewed hosting and reservation system contracts with Hitit. Simulated the full Summer 2024 schedule before filing."
     cv: [rpm]
@@ -70,7 +70,7 @@ bullets:
     cv: []
   - text: "Built a flight-count planner with Gregorian and Hijri dates for season and Umrah planning."
     cv: []
-  - text: "Analyzed Cairo-Jeddah market share by carrier and direction from MIDT booking data."
+  - text: "Analyzed carrier and directional market share from MIDT booking data."
     cv: []
   - text: "Ran route studies for new routes using airport statistics and OAG schedule data."
     cv: []

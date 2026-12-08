@@ -18,7 +18,7 @@ bullets:
     cv: [rpm]
   - text: "Delivered interline agreements with flydubai, Pegasus and Hahn Air, and codeshare agreements with Air Cairo and EgyptAir, from contract to pricing setup and go-live."
     cv: [rpm]
-  - "Core member of the revenue team on Nile Air's Amadeus Altéa implementation, covering Segment Revenue Management, Inventory, DCS and Revenue Accounting. Tested and validated the RMS through a three-phase cutover: shadow mode, gradual cutover, full cutover."
+  - "Core member of the revenue team on Nile Air's Amadeus Altéa implementation, covering Segment Revenue Management, Inventory and Revenue Accounting. Tested and validated the RMS through a three-phase cutover: shadow mode, gradual cutover, full cutover."
   - text: "Configured RMS control rules (autopilot or manual) and business rules for aggregation, price sensitivity, competition and Revenue Opportunity Monitoring, with guidance from Amadeus."
     cv: [rpm]
   - "Worked with ground operations on the Altéa DCS rollout so that no-show, go-show and boarded counts fed the demand forecasts correctly."
