@@ -33,13 +33,21 @@ const bullet = z.union([
       .describe(
         "CV PDFs that show this bullet; [] shows it on the site, llms.txt and resume.json only. The site shows every bullet.",
       ),
+    see: z
+      .array(z.string().min(1))
+      .optional()
+      .describe(
+        "Project ids the bullet's '(see Projects)' points to. A CV PDF missing any of them drops '(see Projects)'.",
+      ),
   }),
 ]);
 
 const bullets = z
   .array(bullet)
   .min(1)
-  .describe("Bullet list shown on the page, llms.txt and resume.json. A plain string, or { text, cv: [sda|rpm] }.");
+  .describe(
+    "Bullet list shown on the page, llms.txt and resume.json. A plain string, or { text, cv: [sda|rpm], see?: [ids] }.",
+  );
 
 const result = z.strictObject({
   label: z.string().min(1).describe("What changed, e.g. 'Unmatched baggage records'."),
@@ -101,6 +109,10 @@ const experience = defineCollection({
     start: yearMonth.describe("First month in the role, YYYY-MM, quoted."),
     end: yearMonth.nullable().describe("Last month in the role, YYYY-MM quoted, or null while it is current."),
     note: z.string().min(1).optional().describe("Optional context line shown above the bullets."),
+    cv: z
+      .strictObject({ org: z.string().min(1).optional(), title: z.string().min(1).optional() })
+      .optional()
+      .describe("How the CV PDFs name the role when it differs from the site, e.g. { org: Independent }."),
     order: displayOrder,
     projects: z
       .array(reference("projects"))

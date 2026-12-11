@@ -33,6 +33,9 @@ numbers. Use lower-case file names with hyphens (`competitor-price-tracker.md`).
 | `results`     | list of results                | no       | Before -> after numbers drawn as a chart; default `[]`. See below.                               |
 | `bullets`     | list of text or `{text, cv}`   | yes      | Bullets; no `cv` = everywhere; `cv: [sda]` = that PDF (and the site) only; `cv: []` = site only. |
 
+A bullet that ends with `(see Projects)` uses the object form with `see: [project ids]`. A CV PDF that leaves
+out any of those projects drops `(see Projects)`; `npm run cv:generate` stops on such a bullet without `see`.
+
 A screenshot entry: `src` is the path from the project file to the image
 (`../../assets/projects/<slug>/01-dashboard.png`), `alt` describes the image and is mandatory, `caption` is optional.
 
@@ -46,6 +49,7 @@ A screenshot entry: `src` is the path from the project file to the image
 | `start`    | `"YYYY-MM"`, quoted            | yes      | First month in the role.                                                                            |
 | `end`      | `"YYYY-MM"`, quoted, or `null` | yes      | Last month in the role; `null` while it is current ("Present").                                     |
 | `note`     | text                           | no       | Context line shown above the bullets.                                                               |
+| `cv`       | `{org?, title?}`               | no       | How the CV PDFs name the role when it differs from the site, e.g. `{ org: Independent }`.           |
 | `order`    | whole number from 1            | yes      | Position in the Experience section, 1 first.                                                        |
 | `projects` | list of project ids            | no       | Projects done in this role, shown as links to their pages; an unknown id fails the build.           |
 | `metrics`  | list of `{value, label}`       | no       | Headline numbers shown as chips under the role title; same shape as project `metrics`.              |

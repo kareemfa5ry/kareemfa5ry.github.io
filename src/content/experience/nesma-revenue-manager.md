@@ -37,7 +37,10 @@ bullets:
     cv: [rpm]
   - text: "Personally designed and developed the complete Revenue Audit Engine, automating 38 existing Finance and Revenue Management rule categories. In one quarter it flagged 1,305 rule breaches across 170 sales partners, about USD 106K in potential revenue leakage, reported weekly and quarterly to management (see Projects)."
     cv: []
-  - "Briefed executive leadership daily on performance and recommendations. Evaluated commercial revenue management systems against the market's needs and built an in-house booking-curve forecast instead, which came within 1.8% of actual monthly revenue (June 2024). Personally developed Power BI dashboards for demand forecasting, customer segmentation and churn analysis (see Projects)."
+    see: [revenue-audit-engine]
+  - text: "Briefed executive leadership daily on performance and recommendations. Evaluated commercial revenue management systems against the market's needs and built an in-house booking-curve forecast instead, which came within 1.8% of actual monthly revenue (June 2024). Personally developed Power BI dashboards for demand forecasting, customer segmentation and churn analysis (see Projects)."
+    cv: [sda, rpm]
+    see: [customer-route-analytics-power-bi]
   - text: "Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window. It uses Power Query, a Power Pivot data model, up to 22 pivot tables and a route profitability matrix, and went through 29 versions over two years."
     cv: [sda]
   - text: "Built a 136-field transaction table, one row per ticket action, combining four sales sources, with every money item kept in both original and reporting currency."
@@ -48,6 +51,7 @@ bullets:
     cv: [rpm]
   - text: "Priced against live competitor data from an automated tracker covering up to 8–9 competing airlines per route (see Projects)."
     cv: [rpm]
+    see: [competitor-price-tracker]
   - text: "Owned weekly, seasonal and next-year flight schedules and aircraft utilisation reporting across owned and leased aircraft. Reviewed hosting and reservation system contracts with Hitit. Simulated the full Summer 2024 schedule before filing."
     cv: [rpm]
   - text: "Reworked change, refund and website service fees from weekly penalty analysis, leading to an approved website service fee increase in June 2024."
