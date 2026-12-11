@@ -31,3 +31,7 @@ __pycache__/
 # CV build: phone number (one line, per machine) and pdflatex output
 cv/phone.txt
 cv/out/
+
+# Chat eval: confidential cases and run reports stay on this machine
+worker/eval/private.json
+worker/eval/report.json
