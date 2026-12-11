@@ -1,37 +1,122 @@
-\documentclass[10pt,a4paper]{article}
-\usepackage[a4paper,left=1.3cm,right=1.3cm,top=0.9cm,bottom=0.9cm]{geometry}
+% The CV design system (navy and gold, US Letter, Roboto): every colour, size and component the generated
+% cv/*.tex files use. scripts/cv/latex.mjs writes only the commands defined here.
+% fix-cm: the Computer Modern symbol fonts (the bullet) scale to any size, so no size substitution
+\RequirePackage{fix-cm}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,left=33.8pt,right=33.8pt,top=24.8pt,bottom=25.5pt]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage[scaled=0.92]{helvet}
-\renewcommand{\familydefault}{\sfdefault}
-\usepackage{xcolor}
+\usepackage[sfdefault]{roboto}
+\input{glyphtounicode}\pdfgentounicode=1
+% Ligatures copy and parse as their letters (f + i, not the single U+FB01), so ATS parsers find "profit"
+% (Roboto names them uniFB01 to uniFB04)
+\pdfglyphtounicode{uniFB01}{0066 0069}\pdfglyphtounicode{uniFB02}{0066 006C}
+\pdfglyphtounicode{uniFB03}{0066 0066 0069}\pdfglyphtounicode{uniFB04}{0066 0066 006C}
+\usepackage[table]{xcolor}
 \usepackage{enumitem}
-\usepackage{titlesec}
+\usepackage{tabularx}
 \usepackage{needspace}
+\usepackage[most]{tcolorbox}
 \usepackage[hidelinks]{hyperref}
 
-\definecolor{ink}{HTML}{222222}
-\definecolor{muted}{HTML}{555555}
-\definecolor{rule}{HTML}{BBBBBB}
-\color{ink}
+% Colours
+\definecolor{cvNavy}{HTML}{001D3D}
+\definecolor{cvGold}{HTML}{FFC300}
+\definecolor{cvDarkGold}{HTML}{795600}
+\definecolor{cvInk}{HTML}{1E293B}
+\definecolor{cvMuted}{HTML}{475569}
+\definecolor{cvHeaderText}{HTML}{DCE5EF}
+\definecolor{cvSummaryBg}{HTML}{F5F8FB}
+\definecolor{cvRoleBg}{HTML}{EDF3F8}
+\definecolor{cvBadgeBg}{HTML}{E3ECF4}
+\definecolor{cvBorder}{HTML}{CEDBE6}
+\definecolor{cvTableAlt}{HTML}{F5F8FB}
+
+% Type sizes: body 8 pt on 10.2 pt
+\renewcommand{\normalsize}{\fontsize{8}{10.2}\selectfont}
+\newcommand{\cvnamefont}{\fontsize{23.5}{26}\selectfont\bfseries}
+\newcommand{\cvheadlinefont}{\fontsize{9}{11}\selectfont\bfseries}
+\newcommand{\cvcontactfont}{\fontsize{7}{9.8}\selectfont}
+\newcommand{\cvtabfont}{\fontsize{7.7}{9}\selectfont\bfseries}
+\newcommand{\cventryfont}{\fontsize{9.3}{11}\selectfont\bfseries}
+\newcommand{\cvdegreefont}{\fontsize{7.5}{11}\selectfont\bfseries}
+\newcommand{\cvsubfont}{\fontsize{8}{11}\selectfont}
+\newcommand{\cvbadgefont}{\fontsize{7.2}{8}\selectfont}
+\newcommand{\cvtablefont}{\fontsize{7.3}{9.3}\selectfont}
+
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \raggedright
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\AtBeginDocument{\normalsize\color{cvInk}}
 
-\titleformat{\section}{\normalsize\bfseries}{}{0pt}{\MakeUppercase}[{\color{rule}\titlerule[0.4pt]}]
-\titlespacing*{\section}{0pt}{5pt}{2pt}
+% Bullets: small dark-gold marker, wrapped lines align with the first word
+\setlist[itemize]{label={\textcolor{cvDarkGold}{\textbullet}},leftmargin=9.7pt,labelsep=4.5pt,
+  itemsep=2.3pt,topsep=4pt,parsep=0pt,partopsep=0pt}
 
-\setlist[itemize]{leftmargin=1.1em,label=\textbullet,itemsep=0pt,topsep=1pt,parsep=0pt,partopsep=0pt}
+% A box with a thin blue-gray border and a gold left edge (summary, entry rows)
+\tcbset{cvaccent/.style={enhanced,arc=2pt,boxrule=0.4pt,leftrule=1.4pt,colframe=cvBorder,boxsep=0pt,coltext=cvInk,
+  overlay={\begin{tcbclipframe}\fill[cvGold](frame.south west) rectangle ([xshift=1.4pt]frame.north west);
+  \end{tcbclipframe}}}}
 
-% \role{title}{organisation}{place and dates}
-\newcommand{\role}[3]{\vspace{3pt}\needspace{3\baselineskip}\textbf{#1}\,\,|\,\,#2\hfill{\small\color{muted}#3}\par}
-% \rolenote{text}
-\newcommand{\rolenote}[1]{{\small\itshape\color{muted}#1}\par}
-% \project{name}{context}
-\newcommand{\project}[2]{\vspace{3pt}\needspace{3\baselineskip}\textbf{#1}\hfill{\small\color{muted}#2}\par}
-% \stack{tools}
-\newcommand{\stack}[1]{{\small\itshape\color{muted}\hspace{1.1em}\textbf{Stack:} #1}\par}
+% \cvhighlight{text}: bold dark gold, for chosen achievements (the highlights list in src/site/cv_files.ts)
+\newcommand{\cvhighlight}[1]{{\bfseries\color{cvDarkGold}#1}}
+% \cvdot: the gold middle dot between header items
+\newcommand{\cvdot}{\enspace{\color{cvGold}\bfseries\textperiodcentered}\enspace}
+% \cvlink{url}{label}: an underlined link
+\newcommand{\cvlink}[2]{\href{#1}{\underline{#2}}}
+
+% \cvheader{name}{headline}{first contact line}{second contact line}
+\newcommand{\cvheader}[4]{%
+  \begin{tcolorbox}[enhanced,arc=3pt,colback=cvNavy,colframe=cvGold,boxrule=0pt,bottomrule=1.1pt,
+    left=14.2pt,right=14.2pt,top=13.3pt,bottom=9.2pt,boxsep=0pt,before skip=0pt,after skip=0pt]
+  {\cvnamefont\color{white}#1\par}\vspace{3.8pt}
+  {\cvheadlinefont\color{cvGold}#2\par}\vspace{5.3pt}
+  {\cvcontactfont\color{cvHeaderText}#3\par#4\par}
+  \end{tcolorbox}}
+
+% \cvsection{title}: navy tab with a gold edge and a rule to the right margin; restarts the row shading
+\newcounter{cvrow}
+\newcommand{\cvsection}[1]{\par\addvspace{6pt}\needspace{75pt}\setcounter{cvrow}{0}%
+  \tcbox[enhanced,on line,arc=1.5pt,colback=cvNavy,colframe=cvGold,boxrule=0pt,leftrule=1.4pt,
+    left=9.3pt,right=9.3pt,top=2.2pt,bottom=2.2pt,boxsep=0pt]{%
+    \rule[-1.45pt]{0pt}{8.4pt}\cvtabfont\color{white}\MakeUppercase{#1}}%
+  {\color{cvBorder}\leaders\hrule height 3.15pt depth -2.4pt\hfill}\par\nopagebreak\addvspace{3pt}}
+
+% \cvsummary{text}: the profile panel
+\newcommand{\cvsummary}[1]{%
+  \begin{tcolorbox}[cvaccent,colback=cvSummaryBg,left=10.8pt,right=10pt,top=7.9pt,bottom=5.4pt,
+    before skip=0pt,after skip=0pt,before upper={\fontsize{8}{10.45}\selectfont}]#1\end{tcolorbox}\par\kern2pt}
+
+% \cvbadge{text}: small rounded location and date badge
+\newcommand{\cvbadge}[1]{\tcbox[enhanced,on line,arc=2pt,boxrule=0.4pt,colframe=cvBorder,colback=cvBadgeBg,
+  left=5.5pt,right=5.5pt,top=1.6pt,bottom=1.6pt,boxsep=0pt]{\rule[-1.9pt]{0pt}{8pt}\cvbadgefont\color{cvNavy}#1}}
+
+% \cventry[name font]{name}{detail}{badge}: an employer, project or degree row; detail and badge may be empty.
+% The badge sits on the right, or alone at the right of a second line when the row is too long.
+\newcommand{\cventry}[4][\cventryfont]{\par\addvspace{3pt}\needspace{48pt}%
+  \begin{tcolorbox}[cvaccent,colback=cvRoleBg,left=9.3pt,right=8.4pt,top=2.85pt,bottom=2.85pt,
+    before skip=0pt,after skip=0pt,before upper={\parfillskip=0pt}]
+  \rule[-3.9pt]{0pt}{12.4pt}{#1\color{cvNavy}#2}%
+  \if\relax\detokenize{#3}\relax\else{\cvsubfont\color{cvDarkGold}\cvdot\color{cvMuted}#3}\fi
+  \if\relax\detokenize{#4}\relax\hfill\null\else\nobreak\hfill\penalty50\hskip1em\null\nobreak\hfill\cvbadge{#4}\fi
+  \end{tcolorbox}\nopagebreak}
+% \rolenote{text}: a muted line under an entry, aligned with the bullet text
+\newcommand{\rolenote}[1]{\par\nopagebreak\vspace{3pt}{\leftskip=9.7pt\itshape\color{cvMuted}#1\par}\nopagebreak}
+% \stack{tools}: the tools line under a project
+\newcommand{\stack}[1]{\par\vspace{2pt}{\cvtablefont\color{cvMuted}\hspace{9.7pt}\textbf{Stack:} #1\par}}
+
+% \cvrow{label}{text}: one row of a two-column table (skills, training, languages); rows alternate shading
+\newcommand{\cvrow}[2]{\par\stepcounter{cvrow}\ifnum\value{cvrow}=1 \addvspace{3pt}\fi\nointerlineskip%
+  \begingroup\setlength{\tabcolsep}{5.2pt}\arrayrulecolor{cvBorder}\setlength{\arrayrulewidth}{0.75pt}%
+  \cvtablefont\ifodd\value{cvrow}\rowcolors{1}{cvTableAlt}{cvTableAlt}\else\rowcolors{1}{white}{white}\fi
+  \noindent\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash\bfseries\leavevmode\color{cvNavy}}
+    p{\dimexpr0.19\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}X}
+  \ifnum\value{cvrow}=1 \hline\fi
+  \rule[-3.3pt]{0pt}{12.6pt}#1\rule[-4.3pt]{0pt}{0pt} & \rule[-3.3pt]{0pt}{12.6pt}#2\rule[-4.3pt]{0pt}{0pt} \\ \hline
+  \end{tabularx}\endgroup\par}
 
 % \cvphone: set by the PDF build from cv/phone.txt; empty when unset
 \providecommand{\cvphone}{}

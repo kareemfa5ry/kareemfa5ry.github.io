@@ -38,6 +38,7 @@ bullets:
     cv: [rpm]
   - text: "Priced against live competitor data from an automated tracker covering up to eight competing airlines per route, and nine on Cairo–Jeddah (see Projects)."
     cv: [rpm]
+    see: [competitor-price-tracker]
   - text: "Owned weekly, seasonal and next-year flight schedules and aircraft utilisation reporting across owned and leased aircraft. Reviewed hosting and reservation system contracts with Hitit. Simulated the full Summer 2024 schedule before filing."
     cv: [rpm]
   - text: "Briefed the CEO and chairman daily on performance and recommendations, with the numbers behind them."
