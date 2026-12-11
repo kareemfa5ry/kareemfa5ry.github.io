@@ -22,12 +22,12 @@ src/components/hero/        GlobeBackdrop: decorative Three.js route globe, one 
 src/islands/                React islands (ProjectFilter: filter chips; ChatWidget: floating chat launcher + dock frame; ChatPanel + chat/: the chat); rule:
                             server-render the content, islands only toggle state; never render content only in React
 src/site/chat.ts            Worker URL, Turnstile site key and starter chips and the showcase's sample Q&A (empty = no chat widget)
-src/site/contact.ts         name, email, LinkedIn, WhatsApp and location used by several components
+src/site/contact.ts         name, email, site URL, LinkedIn, WhatsApp and location used by several components
 src/site/profile.ts         tagline, profile paragraph and the four stat tiles
-src/site/education.ts       education and training lines plus the languages line (home page, llms.txt, CV .tex)
+src/site/education.ts       degrees, training and languages, and the education lines built from them (home page, llms.txt, CV .tex)
 src/site/collections/     by_order.ts: byOrder, sorts content entries by their `order`
 src/site/knowledge/       domain.ts (industry facts), glossary.ts (terms) for llms.txt and the tap-to-explain terms, glossary_split.ts (splits a sentence around terms)
-src/site/cv_files.ts        the two CVs: titles, paths, headlines, ordered project and skill ids (Downloads, llms.txt, .tex)
+src/site/cv_files.ts        the two CVs: titles, paths, headlines, ordered project and skill ids, highlighted phrases (Downloads, llms.txt, .tex)
 src/site/month.ts           monthLabel: "2026-02" -> "Feb 2026" (experience dates, CV .tex)
 src/site/person_jsonld.ts   schema.org Person record (JSON-LD) for the home page head
 src/site/bullets.ts         the front matter bullets of an entry, shared by the pages, llms.txt and resume.json
@@ -46,7 +46,7 @@ tests/e2e/                  Playwright smoke specs of the built site (see tests/
 playwright.config.ts        Playwright config: Chromium, serves dist/ with `npm run preview` on port 4321
 lighthouserc.json           Lighthouse CI budget: category minimums for / and a project page
 scripts/                    Node checks and the Claude Code hooks (see scripts/README.md)
-scripts/cv/                 generate.mjs and latex.mjs: content -> cv/*.tex (`npm run cv:generate`; `--check` runs in `npm run check`)
+scripts/cv/                 generate.mjs, latex.mjs, see_projects.mjs: content -> cv/*.tex (`npm run cv:generate`; `--check` runs in `npm run check`)
 scripts/globe/              make_land_mask.mjs: builds public/globe/land.png from Natural Earth land (run once, the PNG is committed)
 cv/                         preamble.tex (hand-written) and the two generated CV .tex files; built-from.json holds their hashes
 cv/phone.txt, cv/out/       ignored by version control: the phone number (one line) and pdflatex output
@@ -111,7 +111,12 @@ Regenerate it when the tagline or the stats in `src/site/profile.ts` change.
 | Revenue and Pricing Manager | `public/assets/cv/Kareem_Fakhry_CV_Revenue_Pricing_Manager.pdf` |
 
 Both PDFs are built from the generated LaTeX in `cv/` (see Layout); the content lives in `src/content/` and
-`src/site/`, and the CV header, style and layout in `cv/preamble.tex`.
+`src/site/`, and the CV design in `cv/preamble.tex`: US Letter, Roboto, navy and gold, one command per component
+(`\cvheader`, `\cvsection`, `\cvsummary`, `\cventry`, `\cvbadge`, `\cvrow`, `\cvhighlight`).
+
+To show a phrase of the summary or a bullet in bold dark gold, add it word for word to that CV's `highlights` in
+`src/site/cv_files.ts`. The website is unaffected. `npm run cv:generate` stops when a phrase no longer matches
+the text, so a reworded bullet cannot silently lose its highlight.
 
 Needs `pdflatex` on PATH (MacTeX or BasicTeX on macOS, MiKTeX or TeX Live on Windows). The phone number is not
 in the repository: put it on one line in the ignored `cv/phone.txt`. Without that file the build warns

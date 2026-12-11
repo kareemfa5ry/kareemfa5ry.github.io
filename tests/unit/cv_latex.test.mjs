@@ -1,8 +1,57 @@
-// CV LaTeX generator (scripts/cv/): escaping, the Unicode map, and byte-identical output.
+// CV LaTeX generator (scripts/cv/): escaping, the Unicode map, highlights, "(see Projects)" and byte-identical output.
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { generate } from "../../scripts/cv/generate.mjs";
-import { escapeTex } from "../../scripts/cv/latex.mjs";
+import { escapeTex, highlightTex, markHighlights } from "../../scripts/cv/latex.mjs";
+import { resolveSeeProjects } from "../../scripts/cv/see_projects.mjs";
+
+const highlighted = (text, phrases) => escapeTex(markHighlights(text, phrases));
+
+test('"(see Projects)" stays only when the CV shows every project the bullet names', () => {
+  const item = { text: "Built a pipeline and an audit (see Projects).", cv: ["sda"], see: ["pipe", "audit"] };
+  const known = ["pipe", "audit", "other"];
+  assert.equal(resolveSeeProjects(item, ["audit", "pipe"], known, "x"), item.text);
+  assert.equal(resolveSeeProjects(item, ["audit"], known, "x"), "Built a pipeline and an audit.");
+  assert.equal(resolveSeeProjects("No pointer here.", [], known, "x"), "No pointer here.");
+});
+
+test('"(see Projects)" without see ids, or with an unknown id, stops the run', () => {
+  assert.throws(() => resolveSeeProjects("Did it (see Projects).", ["a"], ["a"], "role-x"), /role-x.*see:/);
+  const typo = { text: "Did it (see Projects).", cv: ["rpm"], see: ["pipline"] };
+  assert.throws(() => resolveSeeProjects(typo, [], ["pipeline"], "role-y"), /role-y.*pipline/);
+});
+
+test("a CV names roles by their cv override and never points at a project it leaves out", () => {
+  for (const { cv, text } of generate()) {
+    assert.ok(text.includes("\\cventry{Independent}{Data and AI Consultant}"), cv.id);
+    assert.ok(text.includes("\\cvheader{Kareem Fakhry}"), cv.id);
+    if (!cv.projects.includes("daily-revenue-pipeline")) assert.ok(!text.includes("audit application (see Projects)"));
+  }
+});
+
+test("a highlighted phrase is escaped inside \\cvhighlight, every time it occurs", () => {
+  const twice = "load \\cvhighlight{71\\% to 81\\%}, then \\cvhighlight{71\\% to 81\\%}";
+  assert.equal(highlighted("load 71% to 81%, then 71% to 81%", ["71% to 81%"]), twice);
+  assert.equal(highlightTex("USD 1.6 million & more"), "\\cvhighlight{USD 1.6 million \\& more}");
+});
+
+test("the longest phrase wins, so a shorter one never splits it", () => {
+  const out = highlighted("a USD 1.5 million refund backlog", ["USD 1.5 million", "USD 1.5 million refund backlog"]);
+  assert.equal(out, "a \\cvhighlight{USD 1.5 million refund backlog}");
+});
+
+test("no phrases, or no match, leaves the text as plain escaped text", () => {
+  assert.equal(highlighted("50% of (a+b)", []), "50\\% of (a+b)");
+  assert.equal(highlighted("50% of (a+b)", ["(a+c)"]), "50\\% of (a+b)");
+});
+
+test("every CV's header links the site, LinkedIn, mail and phone", () => {
+  for (const { text } of generate()) {
+    for (const link of ["\\cvlink{https://kareemfa5ry.github.io/}", "mailto:", "tel:\\cvphone", "linkedin.com/in/"]) {
+      assert.ok(text.includes(link), link);
+    }
+  }
+});
 
 test("every special character is escaped, once", () => {
   assert.equal(escapeTex("\\"), "\\textbackslash{}");

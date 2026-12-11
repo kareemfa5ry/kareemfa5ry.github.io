@@ -2,6 +2,8 @@
 export const FULL_NAME = "Kareem Fakhry";
 export const EMAIL = "kareemfa5ry@gmail.com";
 export const MAILTO = `mailto:${EMAIL}`;
+export const SITE_LABEL = "kareemfa5ry.github.io";
+export const SITE_URL = `https://${SITE_LABEL}/`;
 export const LINKEDIN_LABEL = "linkedin.com/in/kareem-fakhry-3899217b";
 export const LINKEDIN_URL = `https://www.${LINKEDIN_LABEL}/`;
 // A WhatsApp username link (not a phone number), so the number never appears on the public site.
