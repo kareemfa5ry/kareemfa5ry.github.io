@@ -316,5 +316,26 @@
     "expect": "answer",
     "must": ["[\\u0600-\\u06FF]{3,}", "(PostgreSQL|بوستجر)"],
     "must_not": ["^[\\x00-\\x7F\\s]+$"]
+  },
+  {
+    "id": "why-pipeline-db",
+    "question": "Why did Kareem move the daily pipeline's processing from Python into the database?",
+    "expect": "answer",
+    "must": ["35 ?GB", "(materiali[sz]ed view|PostgreSQL|database)"],
+    "must_not": []
+  },
+  {
+    "id": "why-no-rag",
+    "question": "Why does Kareem's chatbot read one llms.txt file instead of using vector search or RAG?",
+    "expect": "answer",
+    "must": ["(64 ?KB|cach)", "(chunk|retriev|exact|match)"],
+    "must_not": []
+  },
+  {
+    "id": "why-bags-separate",
+    "question": "Why are extracted baggage events kept separate from ticket-linked bags in the log parser?",
+    "expect": "answer",
+    "must": ["40,981", "(overclaim|recovered revenue|verified|99\\.3)"],
+    "must_not": ["Nesma"]
   }
 ]

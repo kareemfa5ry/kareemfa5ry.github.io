@@ -9,6 +9,7 @@ import { byOrder } from "../site/collections/by_order";
 import { EMAIL, FULL_NAME, LINKEDIN_URL, WHATSAPP_URL, WHATSAPP_USERNAME } from "../site/contact";
 import { CV_FILES } from "../site/cv_files";
 import { EDUCATION, LANGUAGES } from "../site/education";
+import { DECISIONS } from "../site/knowledge/decisions";
 import { DOMAIN } from "../site/knowledge/domain";
 import { GLOSSARY } from "../site/knowledge/glossary";
 import { AVAILABILITY, PROFILE_SUMMARY, TAGLINE } from "../site/profile";
@@ -66,6 +67,9 @@ export async function GET({ site }: APIContext) {
     "",
     "## Education, training and languages",
     ...[...EDUCATION, LANGUAGES].map((line) => `- ${line}`),
+    "",
+    "## Design and commercial decisions",
+    ...DECISIONS.map((line) => `- ${line}`),
     "",
     "## Industry and domain knowledge",
     ...DOMAIN.map((line) => `- ${line}`),

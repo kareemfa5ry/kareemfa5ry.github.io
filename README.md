@@ -26,7 +26,7 @@ src/site/contact.ts         name, email, site URL, LinkedIn, WhatsApp and locati
 src/site/profile.ts         tagline, profile paragraph and the four stat tiles
 src/site/education.ts       degrees, training and languages, and the education lines built from them (home page, llms.txt, CV .tex)
 src/site/collections/     by_order.ts: byOrder, sorts content entries by their `order`
-src/site/knowledge/       domain.ts (industry facts), glossary.ts (terms) for llms.txt and the tap-to-explain terms, glossary_split.ts (splits a sentence around terms)
+src/site/knowledge/       decisions.ts (design trade-offs), domain.ts (industry facts), glossary.ts (terms) for llms.txt and the tap-to-explain terms, glossary_split.ts (splits a sentence around terms)
 src/site/cv_files.ts        the two CVs: titles, paths, headlines, ordered project and skill ids, highlighted phrases (Downloads, llms.txt, .tex)
 src/site/month.ts           monthLabel: "2026-02" -> "Feb 2026" (experience dates, CV .tex)
 src/site/person_jsonld.ts   schema.org Person record (JSON-LD) for the home page head
