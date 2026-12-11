@@ -1,12 +1,16 @@
-// Each role leads with two headline-number chips under its title.
+// Each role leads with headline-number chips under its title: two each, three for the Nesma Revenue Manager.
 import { expect, test } from "@playwright/test";
 
-test("each of the 4 roles shows 2 metric chips, the Revenue Manager one USD 1.5M", async ({ page }) => {
+test("roles show 2 metric chips each, the Revenue Manager 3 with USD 1.5M and 1,305", async ({ page }) => {
   await page.goto("/");
   const roles = page.locator("#experience ol.timeline > li");
   await expect(roles).toHaveCount(4);
-  for (let i = 0; i < 4; i++) {
-    await expect(roles.nth(i).locator(".metric-chips li")).toHaveCount(2);
+  const chipCounts = [2, 3, 2, 2];
+  for (const [i, count] of chipCounts.entries()) {
+    await expect(roles.nth(i).locator(".metric-chips li")).toHaveCount(count);
   }
-  await expect(roles.filter({ hasText: "Revenue Manager · Nesma" })).toContainText("USD 1.5M");
+  const nesma = roles.filter({ hasText: "Revenue Manager · Nesma" });
+  await expect(nesma).toContainText("USD 1.5M");
+  await expect(nesma).toContainText("1,305");
+  await expect(nesma.locator("details.more li")).not.toHaveCount(0);
 });

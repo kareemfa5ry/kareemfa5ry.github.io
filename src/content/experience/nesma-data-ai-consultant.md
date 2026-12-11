@@ -1,20 +1,19 @@
 ---
-title: Data and AI Consultant (freelance)
-org: Freelance
+title: Data and AI Consultant
+org: Independent
 location: Cairo
-cv: { org: Independent, title: Data and AI Consultant }
 start: "2025-02"
 end: null
 order: 1
-projects: [daily-revenue-pipeline, revenue-audit-engine]
+projects: [daily-revenue-pipeline, operational-log-parser]
 metrics:
-  - value: "2"
-    label: data tools built
-  - value: "1,305"
-    label: revenue breaches found in one quarter
+  - value: "68.46M"
+    label: unique raw operational log records normalized
+  - value: "662.6x"
+    label: Passenger Journey pipeline query speedup
 bullets:
-  - text: "Kept on as a consultant after the employee role ended. Built a daily forecasting pipeline and an audit application (see Projects)."
+  - text: "Continued as an independent consultant after the Nesma employment ended, with no formal retention arrangement. Built a daily forecasting pipeline and an operational log parser (see Projects)."
     cv: [sda, rpm]
-    see: [daily-revenue-pipeline, revenue-audit-engine]
+    see: [daily-revenue-pipeline, operational-log-parser]
   - "Since August 2026, running a paid AI programme for the commercial department: a 5-day, 15-hour bilingual Arabic and English foundation course, then advanced sessions on AI agents and automated workflows. Each participant builds and presents a working workflow from their own daily tasks."
 ---

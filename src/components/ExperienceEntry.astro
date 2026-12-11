@@ -16,6 +16,10 @@ const { title, org, location, start, end, note, metrics, bullets, results } = en
 // A reference to an unknown project id already fails the build (content.config.ts).
 const projects = await getEntries(entry.data.projects ?? []);
 const heading = title ? `${title} · ${org}` : org;
+// `lead` bullets show; the rest fold into a <details> so long roles stay scannable without losing anything.
+const all = bulletsFor(bullets);
+const lead = all.slice(0, entry.data.lead ?? all.length);
+const more = all.slice(lead.length);
 ---
 
 <li class="item role reveal" aria-current={end ? undefined : "date"}>
@@ -31,12 +35,24 @@ const heading = title ? `${title} · ${org}` : org;
     {note && <p class="note">{note}</p>}
     <MetricChips metrics={metrics ?? []} />
     <ul>
-      {bulletsFor(bullets).map((text, i) => (
+      {lead.map((text, i) => (
         <li>
           <GlossaryText text={text} id={`exp-${entry.id}-b${i}`} />
         </li>
       ))}
     </ul>
+    {more.length > 0 && (
+      <details class="more">
+        <summary>More from this role ({more.length})</summary>
+        <ul>
+          {more.map((text, i) => (
+            <li>
+              <GlossaryText text={text} id={`exp-${entry.id}-b${lead.length + i}`} />
+            </li>
+          ))}
+        </ul>
+      </details>
+    )}
     {projects.length > 0 && (
       <p class="role-projects meta">
         Projects from this role:
@@ -88,6 +104,10 @@ const heading = title ? `${title} · ${org}` : org;
   }
   .role[aria-current]::after {
     background: var(--accent);
+  }
+  .more summary {
+    cursor: pointer;
+    color: var(--accent);
   }
   .role-projects {
     display: flex;

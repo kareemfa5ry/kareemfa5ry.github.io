@@ -41,20 +41,21 @@ A screenshot entry: `src` is the path from the project file to the image
 
 ## experience
 
-| Field      | Type                           | Required | Meaning                                                                                          |
-| ---------- | ------------------------------ | -------- | ------------------------------------------------------------------------------------------------ |
-| `title`    | text                           | no       | Job title; omit when the roles are in the note (Air Arabia).                                     |
-| `org`      | text                           | yes      | Employer or client.                                                                              |
-| `location` | text                           | yes      | City or region.                                                                                  |
-| `start`    | `"YYYY-MM"`, quoted            | yes      | First month in the role.                                                                         |
-| `end`      | `"YYYY-MM"`, quoted, or `null` | yes      | Last month in the role; `null` while it is current ("Present").                                  |
-| `note`     | text                           | no       | Context line shown above the bullets.                                                            |
-| `cv`       | `{org?, title?}`               | no       | How the CV PDFs name the role when it differs from the site, e.g. `{ org: Independent }`.        |
-| `order`    | whole number from 1            | yes      | Position in the Experience section, 1 first.                                                     |
-| `projects` | list of project ids            | no       | Projects done in this role, shown as links to their pages; an unknown id fails the build.        |
-| `metrics`  | list of `{value, label}`       | no       | Headline numbers shown as chips under the role title; same shape as project `metrics`.           |
-| `results`  | list of results                | no       | Before -> after numbers drawn as a chart; default `[]`.                                          |
-| `bullets`  | list of text or `{text, cv}`   | yes      | Bullets; no `cv` = everywhere; `cv: [sda]` = that PDF (and the site) only; `cv: []` = site only. |
+| Field      | Type                           | Required | Meaning                                                                                             |
+| ---------- | ------------------------------ | -------- | --------------------------------------------------------------------------------------------------- |
+| `title`    | text                           | no       | Job title; omit when the roles are in the note (Air Arabia).                                        |
+| `org`      | text                           | yes      | Employer or client.                                                                                 |
+| `location` | text                           | yes      | City or region.                                                                                     |
+| `start`    | `"YYYY-MM"`, quoted            | yes      | First month in the role.                                                                            |
+| `end`      | `"YYYY-MM"`, quoted, or `null` | yes      | Last month in the role; `null` while it is current ("Present").                                     |
+| `note`     | text                           | no       | Context line shown above the bullets.                                                               |
+| `cv`       | `{org?, title?}`               | no       | How the CV PDFs name the role when it differs from the site, e.g. `{ org: Independent }`.           |
+| `order`    | whole number from 1            | yes      | Position in the Experience section, 1 first.                                                        |
+| `projects` | list of project ids            | no       | Projects done in this role, shown as links to their pages; an unknown id fails the build.           |
+| `metrics`  | list of `{value, label}`       | no       | Headline numbers shown as chips under the role title; same shape as project `metrics`.              |
+| `results`  | list of results                | no       | Before -> after numbers drawn as a chart; default `[]`.                                             |
+| `lead`     | whole number from 1            | no       | Bullets shown before a "More" fold on the page; the rest sit inside it. PDFs and llms.txt list all. |
+| `bullets`  | list of text or `{text, cv}`   | yes      | Bullets; no `cv` = everywhere; `cv: [sda]` = that PDF (and the site) only; `cv: []` = site only.    |
 
 ### results (projects and experience)
 

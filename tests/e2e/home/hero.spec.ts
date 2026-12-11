@@ -9,7 +9,7 @@ test("hero shows three badges and names the employers", async ({ page }) => {
   for (const name of ["Nesma Airlines", "Nile Air", "Air Arabia"]) {
     await expect(employers).toContainText(name);
   }
-  await expect(employers).not.toContainText("Freelance");
+  await expect(employers).not.toContainText("Independent");
 });
 
 test("the before and after chart sits in the Nesma role, not in the hero", async ({ page }) => {

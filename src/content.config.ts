@@ -119,6 +119,12 @@ const experience = defineCollection({
       .optional()
       .describe("Project ids done in this role: file names in src/content/projects/ without .md."),
     metrics: z.array(metric).optional().describe("Headline numbers for this role, shown as chips under the title."),
+    lead: z
+      .number()
+      .int()
+      .positive()
+      .optional()
+      .describe("Bullets shown before a 'More' fold on the page; the rest sit inside it. Omit to show all."),
     bullets,
     results,
   }),
