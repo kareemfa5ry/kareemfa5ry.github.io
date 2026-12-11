@@ -9,6 +9,7 @@ const PROJECTS = [
   "daily-revenue-pipeline",
   "operational-log-parser",
   "revenue-audit-engine",
+  "grounded-ai-assistant",
 ];
 
 test("home page has its title, nav links and no stat tiles below the hero", async ({ page }) => {
@@ -107,9 +108,12 @@ test("home page logs no console errors", async ({ page }) => {
   expect(errors).toEqual([]);
 });
 
-test("each project card has a demo badge ending in seconds", async ({ page }) => {
+// Projects with no public/demos/<slug>/ yet, so their cards show no demo badge.
+const NO_DEMO = ["grounded-ai-assistant"];
+
+test("each project card with a demo has a badge ending in seconds", async ({ page }) => {
   await page.goto("/");
   const badges = page.locator(".badge");
-  await expect(badges).toHaveCount(PROJECTS.length);
+  await expect(badges).toHaveCount(PROJECTS.length - NO_DEMO.length);
   for (const text of await badges.allTextContents()) expect(text).toMatch(/^Watch the demo · \d+ s$/);
 });

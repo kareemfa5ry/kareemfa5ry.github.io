@@ -29,19 +29,21 @@ export const CV_FILES: readonly CvFile[] = [
     title: "Senior Data Analyst",
     blurb: "Data pipelines, BI, forecasting and statistical analysis.",
     href: "/assets/cv/Kareem_Fakhry_CV_Senior_Data_Analyst.pdf",
-    headline: "Senior Data Analyst | Revenue, Pricing and Operations Analytics | SQL · Python · Power BI",
-    projects: [
-      "daily-revenue-pipeline",
-      "operational-log-parser",
-      "customer-route-analytics-power-bi",
-      "revenue-audit-engine",
-    ],
+    headline:
+      "Data & AI Analytics Lead | Production Data Pipelines, Applied AI Workflows & Commercial BI | SQL · Python · Power BI",
+    summary:
+      "Commercial analytics and AI solutions leader with 15 years in aviation, almost 9 of them in revenue management and " +
+      "pricing, leading teams of up to 6 specialists. Delivers end-to-end systems from raw operational data to production " +
+      "decisions: high-scale PostgreSQL and Python pipelines, Power BI star-schema dashboards, statistical forecasting, " +
+      "automated revenue-integrity audits and grounded LLM assistants. Turns ambiguous commercial problems into " +
+      "auditable, maintainable production systems and trains business teams to adopt AI workflows responsibly.",
+    projects: ["daily-revenue-pipeline", "grounded-ai-assistant", "operational-log-parser", "revenue-audit-engine"],
     skills: ["sql-and-databases", "bi-and-reporting", "statistics-and-analysis", "programming", "ai", "source-systems"],
     highlights: [
       // summary, consultant role
-      "15 years in airlines",
-      "SQL and Python data pipelines",
-      "Power BI dashboards",
+      "15 years in aviation",
+      "PostgreSQL and Python pipelines",
+      "grounded LLM assistants",
       "daily forecasting pipeline",
       // Nesma Airlines
       "from one person to five",
@@ -60,6 +62,7 @@ export const CV_FILES: readonly CvFile[] = [
       "8.4 million passengers",
       // projects
       "17 stages",
+      "answers only from a build-generated /llms.txt file",
       "about 9 minutes",
       "every flight departing in the next 14 days",
       "68.46M unique, deduplicated raw operational log records",
@@ -67,7 +70,6 @@ export const CV_FILES: readonly CvFile[] = [
       "99.3% of 938,000 checked bags",
       "a 662.6x improvement",
       "193 automated tests",
-      "significance tests on sampled routes",
       "38 existing Finance and Revenue Management rule categories",
       "1,305 rule breaches across 170 sales partners",
       "USD 108K in avoidable GDS fees",
@@ -98,7 +100,7 @@ export const CV_FILES: readonly CvFile[] = [
       "15 years in airlines",
       "Restarted the commercial side of a grounded airline",
       "USD 1.5 million refund backlog",
-      "paid AI programme for the commercial department",
+      "paid AI program for the commercial department",
       // Nesma Airlines
       "from one person to five",
       "Restarted the revenue department in two to three months",
