@@ -5,7 +5,7 @@ export const DEGREES = [
 ];
 
 export const TRAINING = [
-  "ATPCO fare filing and coding, two-week instructor-led programme, Nile Air head office",
+  "ATPCO fare filing and coding, two-week instructor-led program, Nile Air head office",
   "Business Process Outsourcing Skills Programme, Information Technology Institute (ITI), nine months",
 ];
 

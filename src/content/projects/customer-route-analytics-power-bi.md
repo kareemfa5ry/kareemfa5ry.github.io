@@ -4,7 +4,7 @@ org: Nesma Airlines
 period: "2022–2025"
 order: 1
 summary: >-
-  Power BI dashboards for demand forecasting, customer segmentation, personalised offers and churn, backed by significance tests on sampled routes.
+  Power BI dashboards for demand forecasting, customer segmentation, personalized offers and churn, backed by significance tests on sampled routes.
 stack: [Power BI, Power Query, Star schema, SQL, Excel]
 skills: [bi-and-reporting, statistics-and-analysis, sql-and-databases]
 metrics: []
@@ -27,15 +27,15 @@ screenshots:
 bullets:
   - text: "Role: Revenue Manager, Nesma Airlines."
     cv: []
-  - "Built dashboards for demand forecasting, customer segmentation by classification, personalised offers and customer churn."
+  - "Built dashboards for demand forecasting, customer segmentation by classification, personalized offers and customer churn."
   - "Used averages, medians and spread measures, box plots to find outliers, and significance tests on sampled routes to check whether differences between routes were real before acting on them."
-  - text: "The dashboards covered forecasting, customer segmentation, personalised offers and churn."
+  - text: "The dashboards covered forecasting, customer segmentation, personalized offers and churn."
     cv: []
-  - text: "Data was modelled as a star schema: a central fact table joined one-to-many to lookup tables, in Power BI and in Excel's Data Model, loaded with Power Query."
+  - text: "Data was modeled as a star schema: a central fact table joined one-to-many to lookup tables, in Power BI and in Excel's Data Model, loaded with Power Query."
     cv: []
   - text: "Statistics were used to check before acting. Mean, median and spread described each route, box plots exposed outliers, and significance tests on sampled routes separated a real difference from chance, to prove or reject a hypothesis."
     cv: []
-  - text: "Classification sorted customers into groups, which fed the segmentation and the personalised offers, and churn analysis showed who was likely to stop booking."
+  - text: "Classification sorted customers into groups, which fed the segmentation and the personalized offers, and churn analysis showed who was likely to stop booking."
     cv: []
   - text: "The tools were Power BI, Power Query and Excel."
     cv: []

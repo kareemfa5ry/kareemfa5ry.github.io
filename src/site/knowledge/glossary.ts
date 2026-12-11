@@ -5,12 +5,12 @@ export const GLOSSARY: readonly { term: string; meaning: string }[] = [
     term: "ADM",
     meaning: "Agency Debit Memo: a charge an airline sends a travel agent for breaking a rule, through the BSP.",
   },
-  { term: "AOC", meaning: "Air Operator Certificate: the licence that lets an airline fly." },
+  { term: "AOC", meaning: "Air Operator Certificate: the license that lets an airline fly." },
   { term: "ATPCO", meaning: "The industry database where airlines file fares and fare rules so every GDS shows them." },
   {
     term: "BIDT",
     meaning:
-      "GDS billing data showing each booking action an agent made; used to audit booking behaviour and GDS costs.",
+      "GDS billing data showing each booking action an agent made; used to audit booking behavior and GDS costs.",
   },
   {
     term: "Block hours",
@@ -21,7 +21,7 @@ export const GLOSSARY: readonly { term: string; meaning: string }[] = [
   { term: "BSP", meaning: "IATA's Billing and Settlement Plan: collects money from agents and pays airlines." },
   {
     term: "Churning",
-    meaning: "An agent booking and cancelling the same seats again and again; costs GDS fees and blocks seats.",
+    meaning: "An agent booking and canceling the same seats again and again; costs GDS fees and blocks seats.",
   },
   { term: "Codeshare", meaning: "Selling a partner airline's flight under your own flight number." },
   { term: "Coupon", meaning: "One flight on a ticket; a ticket can have several coupons." },
@@ -40,12 +40,12 @@ export const GLOSSARY: readonly { term: string; meaning: string }[] = [
   { term: "OTA", meaning: "Online Travel Agency." },
   {
     term: "Passive segment",
-    meaning: "A booking created only to issue a ticket, not to hold a seat; must be ticketed or cancelled.",
+    meaning: "A booking created only to issue a ticket, not to hold a seat; must be ticketed or canceled.",
   },
   { term: "PNR", meaning: "Passenger Name Record: the booking file." },
   { term: "Seat factor (SF%)", meaning: "Passengers divided by seats: how full the flights are." },
   { term: "Sector", meaning: "One flight from one airport to the next." },
-  { term: "Void", meaning: "Cancelling a ticket within the allowed window, usually the same day, with no charge." },
+  { term: "Void", meaning: "Canceling a ticket within the allowed window, usually the same day, with no charge." },
   { term: "Yield", meaning: "Average revenue per passenger (or per passenger kilometre)." },
   { term: "Checksum", meaning: "A short fingerprint of a row; if it changes, the row changed." },
   { term: "ETL", meaning: "Extract, transform, load: taking data from systems, cleaning it and loading it for use." },

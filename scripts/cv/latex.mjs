@@ -97,7 +97,7 @@ export function educationBlock(degrees, training, languages) {
   return [
     section("Education, training & languages"),
     ...degrees.map((d) => `\\cventry[\\cvdegreefont]{${e(d.degree)}}{${e(d.school)}}{${e(d.year)}}`),
-    ...(training.length ? [`\\cvrow{Specialised training}{${e(training.join(" · "))}}`] : []),
+    ...(training.length ? [`\\cvrow{Specialized training}{${e(training.join(" · "))}}`] : []),
     `\\cvrow{Languages}{${e(languages)}}`,
   ].join("\n");
 }

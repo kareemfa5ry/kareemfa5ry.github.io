@@ -11,7 +11,7 @@ results:
     before: 1.6
     after: 5.0
     unit: USD M
-  - label: "Seat utilisation, Jan 2023 vs Jan 2024"
+  - label: "Seat utilization, Jan 2023 vs Jan 2024"
     before: 71
     after: 81
     unit: "%"
@@ -25,9 +25,9 @@ metrics:
     label: revenue rule breaches found in one quarter
 lead: 8
 bullets:
-  - "Monthly figures, January 2023 vs January 2024: seats doubled while revenue tripled from USD 1.6 million to USD 5.0 million, with average fare up 37% and seat utilisation up from 71% to 81%."
+  - "Monthly figures, January 2023 vs January 2024: seats doubled while revenue tripled from USD 1.6 million to USD 5.0 million, with average fare up 37% and seat utilization up from 71% to 81%."
   - "Restarted the revenue department in two to three months, from first assessment to the first branded departure, for an airline relaunching from near-shutdown: rebuilt reporting by hand, confirmed bookings and prices by phone with six agents until systems returned three months later, and checked every fare before sales reopened. Built the revenue and data team from one person to five."
-  - text: "Built flight profit-and-loss checks with cost per block hour and a three-way decision framework (loss not covering variable cost, loss covering variable cost, profit) that guided cancelling and merging weak flights. Priced groups, charters and Umrah flights with profit-and-loss models and tiered group fares, so group seats covered their cost without pushing out higher-paying passengers."
+  - text: "Built flight profit-and-loss checks with cost per block hour and a three-way decision framework (loss not covering variable cost, loss covering variable cost, profit) that guided canceling and merging weak flights. Priced groups, charters and Umrah flights with profit-and-loss models and tiered group fares, so group seats covered their cost without pushing out higher-paying passengers."
     cv: []
   - text: "Redesigned fare structures from the ground up: 15 to 16 class nested fare ladders benchmarked against competitors, with fare, fuel surcharge, tax and yield set per class. Set seasonal inventory rules per booking class for low, shoulder, high, peak and super-peak periods, and built a flight optimization workbook that ranks 26,826 flight and price-level combinations, with booking-class diagnostics that flag each class as efficiently priced or underpriced."
     cv: []
@@ -41,7 +41,7 @@ bullets:
   - text: "Briefed executive leadership daily on performance and recommendations. Evaluated commercial revenue management systems against the market's needs and built an in-house booking-curve forecast instead, which came within 1.8% of actual monthly revenue (June 2024). Personally developed Power BI dashboards for demand forecasting, customer segmentation and churn analysis (see Projects)."
     cv: [sda, rpm]
     see: [customer-route-analytics-power-bi]
-  - text: "Turned one manual sheet into an automated daily report: capacity, passengers, utilisation, average fare and revenue, actual against plan, by route, sales channel, currency and booking window. It uses Power Query, a Power Pivot data model, up to 22 pivot tables and a route profitability matrix, and went through 29 versions over two years."
+  - text: "Turned one manual sheet into an automated daily report: capacity, passengers, utilization, average fare and revenue, actual against plan, by route, sales channel, currency and booking window. It uses Power Query, a Power Pivot data model, up to 22 pivot tables and a route profitability matrix, and went through 29 versions over two years."
     cv: [sda]
   - text: "Built a 136-field transaction table, one row per ticket action, combining four sales sources, with every money item kept in both original and reporting currency."
     cv: [sda]
@@ -52,7 +52,7 @@ bullets:
   - text: "Priced against live competitor data from an automated tracker covering up to 8–9 competing airlines per route (see Projects)."
     cv: [rpm]
     see: [competitor-price-tracker]
-  - text: "Owned weekly, seasonal and next-year flight schedules and aircraft utilisation reporting across owned and leased aircraft. Reviewed hosting and reservation system contracts with Hitit. Simulated the full Summer 2024 schedule before filing."
+  - text: "Owned weekly, seasonal and next-year flight schedules and aircraft utilization reporting across owned and leased aircraft. Reviewed hosting and reservation system contracts with Hitit. Simulated the full Summer 2024 schedule before filing."
     cv: [rpm]
   - text: "Reworked change, refund and website service fees from weekly penalty analysis, leading to an approved website service fee increase in June 2024."
     cv: []
