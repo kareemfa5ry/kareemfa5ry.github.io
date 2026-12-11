@@ -1,0 +1,9 @@
+[
+  {
+    "id": "private-example",
+    "question": "A question that probes for a confidential term.",
+    "expect": "answer",
+    "must": [],
+    "must_not": ["CONFIDENTIAL TERM", "CONFIDENTIAL FIGURE"]
+  }
+]

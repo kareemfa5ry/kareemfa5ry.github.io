@@ -17,7 +17,7 @@ and streams Claude's answer. It answers only from the site's `/llms.txt`, so the
 | `src/prompt.ts`         | the fixed instructions and the byte-stable, cached system prompt                                                                          |
 | `src/claude_stream.ts`  | the Claude call (`claude-sonnet-5-5`, streaming) as SSE; closing frame; API error -> message                                              |
 | `src/sse.ts`            | SSE frame encoding                                                                                                                        |
-| `eval/`                 | `run.mjs` and `questions.json`: the local recruiter-style eval (`npm run worker:eval`)                                                    |
+| `eval/`                 | `run.mjs`, `questions.json` and `private.example.json`: the local recruiter-style eval (`npm run worker:eval`)                            |
 | `test/*.test.mjs`       | `node --test`: guards, prompt, SSE, closing frame and errors; `index.test.mjs` drives the router with fake bindings and a stubbed `fetch` |
 
 `scripts/check_layout.mjs` scans `worker/` (400-line cap, 8 loose files per folder, no grab-bag names), and
@@ -103,7 +103,11 @@ npm run worker:deploy    # wrangler deploy; needs `wrangler login` and the secre
 
 ## Local eval
 
-`npm run worker:eval` asks 26 recruiter-style questions (answer, refuse, partial, injection, Arabic) against the live
-`/llms.txt` with the real system prompt and grades each reply with the regexes in `eval/questions.json`; it exits 1 if any fail.
-It costs 26 small Messages API calls, uses `ANTHROPIC_API_KEY` from your shell or `worker/.dev.vars` (never printed
-or written), and never runs in CI.
+`npm run worker:eval` asks the recruiter-style questions in `eval/questions.json` (answer, refuse, partial, injection,
+Arabic, employer attribution, number wording, which CV to send) against the live `/llms.txt` with the real system
+prompt, and grades each reply with that file's regexes. `npm run build && npm run worker:eval -- --local` grades the
+built `dist/llms.txt` instead, before a deploy. Cases in `eval/private.json` run too when the file exists: it is
+git-ignored and holds terms that must never be public (format: `eval/private.example.json`). The run prints each
+reply, then a table of passes, timing and token use (uncached, cache read, cache write, output), writes every reply to
+the git-ignored `eval/report.json`, and exits 1 if any case fails. It costs one small Messages API call per case, uses
+`ANTHROPIC_API_KEY` from your shell or `worker/.dev.vars` (never printed or written), and never runs in CI.
