@@ -6,7 +6,7 @@ export const DEGREES = [
 
 export const TRAINING = [
   "ATPCO fare filing and coding, two-week instructor-led program, Nile Air head office",
-  "Business Process Outsourcing Skills Programme, Information Technology Institute (ITI), nine months",
+  "Business Process Outsourcing Skills Program, Information Technology Institute (ITI), nine months",
 ];
 
 export const EDUCATION = [...DEGREES.map(({ degree, school, year }) => `${degree}, ${school}, ${year}`), ...TRAINING];
