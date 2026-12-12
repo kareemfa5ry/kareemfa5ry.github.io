@@ -38,11 +38,18 @@ const employers = [...new Set(entries.map((entry) => entry.data.org))].filter((o
   </ul>
   <div class="cta">
     {CV_FILES.map((cv) => (
-      <a class="btn primary" href={cv.href} download>
+      <a class="btn primary" href={cv.href} download data-umami-event="cv-download" data-umami-event-file={cv.title}>
         {cv.title} CV
       </a>
     ))}
-    <button type="button" class="btn secondary" data-chat-open aria-expanded="false">
+    <button
+      type="button"
+      class="btn secondary"
+      data-chat-open
+      aria-expanded="false"
+      data-umami-event="chat-open"
+      data-umami-event-from="hero"
+    >
       <span class="when-closed">Ask about Kareem</span>
       <span class="when-open">Minimize the chat</span>
     </button>

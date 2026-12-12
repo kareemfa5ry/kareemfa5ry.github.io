@@ -38,7 +38,14 @@ import { AVAILABILITY_BADGES, AVAILABILITY_DETAILS } from "../../site/profile";
         WhatsApp @{WHATSAPP_USERNAME}
       </a>
       {CHAT_ENABLED && (
-        <button type="button" class="btn" data-chat-open aria-expanded="false">
+        <button
+          type="button"
+          class="btn"
+          data-chat-open
+          aria-expanded="false"
+          data-umami-event="chat-open"
+          data-umami-event-from="contact"
+        >
           <span class="when-closed">Ask the assistant</span>
           <span class="when-open">Minimize the chat</span>
         </button>

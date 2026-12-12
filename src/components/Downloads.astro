@@ -10,7 +10,7 @@ import { CV_FILES } from "../site/cv_files";
       <div class="dl card lift topbar reveal">
         <h3>{cv.title}</h3>
         <p>{cv.blurb}</p>
-        <a class="btn primary" href={cv.href} download>
+        <a class="btn primary" href={cv.href} download data-umami-event="cv-download" data-umami-event-file={cv.title}>
           Download PDF
         </a>
       </div>
