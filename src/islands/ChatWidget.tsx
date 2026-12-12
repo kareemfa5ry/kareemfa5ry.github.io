@@ -115,6 +115,8 @@ export default function ChatWidget({ workerUrl, siteKey }: { workerUrl: string; 
         aria-label="Ask about Kareem"
         aria-expanded={open}
         hidden={open}
+        data-umami-event="chat-open"
+        data-umami-event-from="launcher"
         onClick={() => setOpen(true)}
       >
         <AgentIcon />

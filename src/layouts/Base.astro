@@ -48,6 +48,14 @@ const FAVICON =
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href={FAVICON} />
     <link rel="alternate" type="application/json" href="/resume.json" />
+    <!-- Umami page analytics: no cookies; data-domains keeps localhost, CI and Lighthouse runs out of the counts. -->
+    <script
+      is:inline
+      defer
+      src="https://cloud.umami.is/script.js"
+      data-website-id="537912db-ed2d-4787-967f-ce9a8a50346a"
+      data-domains="kareemfa5ry.github.io"
+    ></script>
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
   <body>

@@ -2,6 +2,7 @@
 import { useRef, useState } from "react";
 import { EMAIL } from "../../site/contact";
 import { trimHistory, type Turn } from "./chat_history";
+import { track } from "./track";
 
 export interface Line {
   id: number;
@@ -166,6 +167,7 @@ export function useChatStream(workerUrl: string, siteKey: string, box: React.Ref
     } else {
       past.current = [...messages, { role: "assistant", content: text }];
     }
+    track("chat-question", { result: failed.current.length === 0 ? "answered" : "failed" });
     setBusy(false);
     return failed.current.length === 0;
   };

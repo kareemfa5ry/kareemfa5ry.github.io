@@ -27,7 +27,11 @@ function bin(name, args) {
     console.error(`fable-code: ${name} not found: run npm install in ${process.cwd()}`);
     process.exit(2);
   }
-  const run = spawnSync(path, args, { encoding: "utf8", shell: process.platform === "win32" });
+  // Windows runs .cmd only through a shell; one quoted command line, as Node 24+ deprecates args with shell (DEP0190).
+  const run =
+    process.platform === "win32"
+      ? spawnSync([path, ...args].map((a) => `"${a}"`).join(" "), { encoding: "utf8", shell: true })
+      : spawnSync(path, args, { encoding: "utf8" });
   return { status: run.status, out: `${run.stdout ?? ""}${run.stderr ?? ""}` };
 }
 

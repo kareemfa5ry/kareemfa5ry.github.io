@@ -86,6 +86,8 @@ export default function ChatPanel({ workerUrl, siteKey, ask }: Props) {
               type="button"
               className={`${styles.chip} pop`}
               disabled={busy}
+              data-umami-event="chat-chip"
+              data-umami-event-label={label}
               onClick={async () => {
                 setUsed((u) => [...u, label]);
                 if (!(await send(prompt))) setUsed((u) => u.filter((l) => l !== label));

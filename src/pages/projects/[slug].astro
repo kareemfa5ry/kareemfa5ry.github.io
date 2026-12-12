@@ -46,6 +46,8 @@ const meta = period ? `${org}, ${period}` : org;
       class="btn secondary"
       data-chat-open
       data-chat-prompt={projectQuestion(title)}
+      data-umami-event="chat-project"
+      data-umami-event-project={title}
       style="display:none"
     >
       Ask about this project
