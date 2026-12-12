@@ -35,3 +35,4 @@ cv/out/
 # Chat eval: confidential cases and run reports stay on this machine
 worker/eval/private.json
 worker/eval/report.json
+*.stackdump
